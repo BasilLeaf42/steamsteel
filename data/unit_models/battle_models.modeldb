@@ -5043,7 +5043,7 @@
 43 unit_models/_Units/sve/sve_cav_1g_lod0.mesh 20000 
 43 unit_models/_Units/sve/sve_cav_1g_lod0.mesh 20000 
 43 unit_models/_Units/sve/sve_cav_1g_lod0.mesh 20000 
-3 
+5 
 7 normans 
 50 unit_models/_Units/sve/textures/sve_cav_1g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
@@ -5056,7 +5056,15 @@
 50 unit_models/_Units/sve/textures/sve_cav_1g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
 35 unit_sprites/tmp_cavalry_sprite.spr 
-3 
+6 aztecs 
+50 unit_models/_Units/sve/textures/sve_cav_1g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+35 unit_sprites/tmp_cavalry_sprite.spr 
+4 merc 
+50 unit_models/_Units/sve/textures/sve_cav_1g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+35 unit_sprites/tmp_cavalry_sprite.spr 
+5 
 7 normans 
 58 unit_models/_Units/attachments/textures/whi_rugrxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
@@ -5064,6 +5072,12 @@
 58 unit_models/_Units/attachments/textures/whi_rugrxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 5 slave 
+58 unit_models/_Units/attachments/textures/whi_rugrxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+6 aztecs 
+58 unit_models/_Units/attachments/textures/whi_rugrxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+4 merc 
 58 unit_models/_Units/attachments/textures/whi_rugrxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 1 
@@ -9801,7 +9815,7 @@
 43 unit_models/_Units/fra/fra_for_2g_lod0.mesh 20000 
 43 unit_models/_Units/fra/fra_for_2g_lod0.mesh 20000 
 43 unit_models/_Units/fra/fra_for_2g_lod0.mesh 20000 
-2 
+4 
 6 france 
 50 unit_models/_Units/fra/textures/fra_for_2g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
@@ -9810,11 +9824,25 @@
 50 unit_models/_Units/fra/textures/fra_for_2g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
 51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
-2 
+6 aztecs 
+50 unit_models/_Units/fra/textures/fra_for_2g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+4 merc 
+50 unit_models/_Units/fra/textures/fra_for_2g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+4 
 6 france 
 58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 5 slave 
+58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+6 aztecs 
+58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+4 merc 
 58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 1 
