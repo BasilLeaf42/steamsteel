@@ -8174,38 +8174,6 @@ settlement
 	}	
 	building
 	{
-		type core_building stone_wall
-	}
-	building
-	{
-		type equestrian earls_stables 
-	}
-	building
-	{
-		type barracks militia_barracks 
-	}
-	building
-	{
-		type professional_military military_academy
-	}
-	building
-	{
-		type cannon cannon_maker 
-	}
-	building
-	{
-		type smith blacksmith 
-	}
-	building
-	{
-		type market market 
-	}
-	building
-	{
-		type hinterland_roads paved_roads 
-	}
-	building
-	{
 		type hinterland_farms farms 
 	}
 	building
@@ -8416,38 +8384,6 @@ settlement
 	{
 		type hinterland_roads highways
 	}	
-	building
-	{
-		type core_building stone_wall
-	}
-	building
-	{
-		type equestrian earls_stables 
-	}
-	building
-	{
-		type barracks militia_barracks 
-	}
-	building
-	{
-		type professional_military military_academy
-	}
-	building
-	{
-		type cannon cannon_maker 
-	}
-	building
-	{
-		type smith blacksmith 
-	}
-	building
-	{
-		type market market 
-	}
-	building
-	{
-		type hinterland_roads paved_roads 
-	}
 	building
 	{
 		type hinterland_farms farms 
