@@ -886,7 +886,7 @@
 43 unit_models/_Units/aby/aby_inf_3g_lod0.mesh 20000 
 43 unit_models/_Units/aby/aby_inf_3g_lod0.mesh 20000 
 43 unit_models/_Units/aby/aby_inf_3g_lod0.mesh 20000 
-2 
+5 
 12 papal_states 
 50 unit_models/_Units/aby/textures/aby_inf_3g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
@@ -895,11 +895,32 @@
 50 unit_models/_Units/aby/textures/aby_inf_3g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
 51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
-2 
+6 golden 
+50 unit_models/_Units/aby/textures/aby_inf_3g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+4 lith 
+50 unit_models/_Units/aby/textures/aby_inf_3g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+5 moors 
+50 unit_models/_Units/aby/textures/aby_inf_3g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+5 
 12 papal_states 
 58 unit_models/_Units/attachments/textures/afr_grfrgb.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 5 slave 
+58 unit_models/_Units/attachments/textures/afr_grfrgb.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+6 golden 
+58 unit_models/_Units/attachments/textures/afr_grfrgb.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+4 lith 
+58 unit_models/_Units/attachments/textures/afr_grfrgb.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+5 moors 
 58 unit_models/_Units/attachments/textures/afr_grfrgb.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 1 
@@ -1156,7 +1177,7 @@
 43 unit_models/_Units/aus/aus_lan_1g_lod0.mesh 20000 
 43 unit_models/_Units/aus/aus_lan_1g_lod0.mesh 20000 
 43 unit_models/_Units/aus/aus_lan_1g_lod0.mesh 20000 
-2 
+8 
 5 spain 
 50 unit_models/_Units/aus/textures/aus_lan_1g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
@@ -1165,11 +1186,53 @@
 50 unit_models/_Units/aus/textures/aus_lan_1g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
 35 unit_sprites/tmp_cavalry_sprite.spr 
-2 
+6 aztecs 
+50 unit_models/_Units/aus/textures/aus_lan_1g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+35 unit_sprites/tmp_cavalry_sprite.spr 
+7 denmark 
+50 unit_models/_Units/aus/textures/aus_lan_1g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+35 unit_sprites/tmp_cavalry_sprite.spr 
+6 france 
+50 unit_models/_Units/aus/textures/aus_lan_1g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+35 unit_sprites/tmp_cavalry_sprite.spr 
+7 hungary 
+50 unit_models/_Units/aus/textures/aus_lan_1g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+35 unit_sprites/tmp_cavalry_sprite.spr 
+6 russia 
+50 unit_models/_Units/aus/textures/aus_lan_1g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+35 unit_sprites/tmp_cavalry_sprite.spr 
+8 scotland 
+50 unit_models/_Units/aus/textures/aus_lan_1g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+35 unit_sprites/tmp_cavalry_sprite.spr 
+8 
 5 spain 
 58 unit_models/_Units/attachments/textures/whi_spusxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 5 slave 
+58 unit_models/_Units/attachments/textures/whi_spusxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+6 aztecs 
+58 unit_models/_Units/attachments/textures/whi_spusxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+7 denmark 
+58 unit_models/_Units/attachments/textures/whi_spusxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+6 france 
+58 unit_models/_Units/attachments/textures/whi_spusxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+7 hungary 
+58 unit_models/_Units/attachments/textures/whi_spusxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+6 russia 
+58 unit_models/_Units/attachments/textures/whi_spusxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+8 scotland 
 58 unit_models/_Units/attachments/textures/whi_spusxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 1 
@@ -1186,7 +1249,7 @@
 43 unit_models/_Units/net/ace_mar_1g_lod0.mesh 20000 
 43 unit_models/_Units/net/ace_mar_1g_lod0.mesh 20000 
 43 unit_models/_Units/net/ace_mar_1g_lod0.mesh 20000 
-3 
+4 
 7 mongols 
 50 unit_models/_Units/net/textures/ace_mar_1g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
@@ -1199,7 +1262,11 @@
 50 unit_models/_Units/net/textures/ace_mar_1g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
 43 unit_sprites/russia_Druzhina_ug1_sprite.spr 
-3 
+5 bulga 
+50 unit_models/_Units/net/textures/ace_mar_1g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+43 unit_sprites/russia_Druzhina_ug1_sprite.spr 
+4 
 7 mongols 
 58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0  
@@ -1207,6 +1274,9 @@
 58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0  
 5 slave 
+58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+5 bulga 
 58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 1 
@@ -1367,7 +1437,7 @@
 12 qajargeneral 
 1 1 
 47 unit_models/_Units/bnw/qajari_general_lod0.mesh 20000 
-6 
+7 
 5 egypt 
 57 unit_models/_Units/bnw/textures/german_general_eg.texture 
 56 unit_models/_Units/bnw/textures/german_general_n.texture 0 
@@ -1386,7 +1456,10 @@
 5 slave 
 54 unit_models/_Units/bnw/textures/german_general.texture 
 56 unit_models/_Units/bnw/textures/german_general_n.texture 0 
-6 
+5 bulga 
+54 unit_models/_Units/bnw/textures/german_general.texture 
+56 unit_models/_Units/bnw/textures/german_general_n.texture 0 
+7 
 5 egypt 
 57 unit_models/_Units/bnw/textures/german_general_eg.texture 
 56 unit_models/_Units/bnw/textures/german_general_n.texture 0 
@@ -1403,6 +1476,9 @@
 54 unit_models/_Units/bnw/textures/german_general.texture 
 56 unit_models/_Units/bnw/textures/german_general_n.texture 0 
 5 slave 
+54 unit_models/_Units/bnw/textures/german_general.texture 
+56 unit_models/_Units/bnw/textures/german_general_n.texture 0 
+5 bulga 
 54 unit_models/_Units/bnw/textures/german_general.texture 
 56 unit_models/_Units/bnw/textures/german_general_n.texture 0 
 4 
@@ -3587,7 +3663,7 @@
 44 unit_models/_Units/bnw/maley_noble_lod0.mesh 20000 
 44 unit_models/_Units/bnw/maley_noble_lod0.mesh 20000 
 44 unit_models/_Units/bnw/maley_noble_lod0.mesh 20000 
-3 
+4 
 3 cru 
 51 unit_models/_Units/bnw/textures/maley_noble.texture 
 53 unit_models/_Units/bnw/textures/maley_noble_n.texture 
@@ -3600,7 +3676,11 @@
 51 unit_models/_Units/bnw/textures/maley_noble.texture 
 53 unit_models/_Units/bnw/textures/maley_noble_n.texture 
 51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
-3 
+5 bulga 
+51 unit_models/_Units/bnw/textures/maley_noble.texture 
+53 unit_models/_Units/bnw/textures/maley_noble_n.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+4 
 3 cru 
 52 unit_models/_Units/bnw/textures/maley_noble2.texture 
 54 unit_models/_Units/bnw/textures/maley_noble2_n.texture 0 
@@ -3608,6 +3688,9 @@
 52 unit_models/_Units/bnw/textures/maley_noble2.texture 
 54 unit_models/_Units/bnw/textures/maley_noble2_n.texture 0 
 4 merc 
+52 unit_models/_Units/bnw/textures/maley_noble2.texture 
+54 unit_models/_Units/bnw/textures/maley_noble2_n.texture 0 
+5 bulga 
 52 unit_models/_Units/bnw/textures/maley_noble2.texture 
 54 unit_models/_Units/bnw/textures/maley_noble2_n.texture 0 
 1 
@@ -3863,7 +3946,7 @@
 43 unit_models/_Units/aby/aby_grd_1g_lod0.mesh 20000 
 43 unit_models/_Units/aby/aby_grd_1g_lod0.mesh 20000 
 43 unit_models/_Units/aby/aby_grd_1g_lod0.mesh 20000 
-2 
+3 
 12 papal_states 
 50 unit_models/_Units/aby/textures/aby_grd_1g.texture 
 50 unit_models/_Units/aby/textures/aby_spr_nm.texture 
@@ -3872,11 +3955,18 @@
 50 unit_models/_Units/aby/textures/aby_grd_1g.texture 
 50 unit_models/_Units/aby/textures/aby_spr_nm.texture 
 51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
-2
+3 cru 
+50 unit_models/_Units/aby/textures/aby_grd_1g.texture 
+50 unit_models/_Units/aby/textures/aby_spr_nm.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+3
 12 papal_states 
 50 unit_models/_Units/aby/textures/aby_eqp_1g.texture 
 50 unit_models/_Units/aby/textures/aby_eqp_nm.texture 0 
 5 slave 
+50 unit_models/_Units/aby/textures/aby_eqp_1g.texture 
+50 unit_models/_Units/aby/textures/aby_eqp_nm.texture 0 
+3 cru 
 50 unit_models/_Units/aby/textures/aby_eqp_1g.texture 
 50 unit_models/_Units/aby/textures/aby_eqp_nm.texture 0 
 1 
@@ -3923,7 +4013,7 @@
 43 unit_models/_Units/aby/aby_spr_1g_lod0.mesh 20000 
 43 unit_models/_Units/aby/aby_spr_1g_lod0.mesh 20000 
 43 unit_models/_Units/aby/aby_spr_1g_lod0.mesh 20000 
-2 
+3 
 12 papal_states 
 50 unit_models/_Units/aby/textures/aby_spr_1g.texture 
 50 unit_models/_Units/aby/textures/aby_spr_nm.texture 
@@ -3932,11 +4022,18 @@
 50 unit_models/_Units/aby/textures/aby_spr_1g.texture 
 50 unit_models/_Units/aby/textures/aby_spr_nm.texture 
 51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
-2
+4 lith 
+50 unit_models/_Units/aby/textures/aby_spr_1g.texture 
+50 unit_models/_Units/aby/textures/aby_spr_nm.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+3
 12 papal_states 
 50 unit_models/_Units/aby/textures/aby_eqp_1g.texture 
 50 unit_models/_Units/aby/textures/aby_eqp_nm.texture 0 
 5 slave 
+50 unit_models/_Units/aby/textures/aby_eqp_1g.texture 
+50 unit_models/_Units/aby/textures/aby_eqp_nm.texture 0 
+4 lith 
 50 unit_models/_Units/aby/textures/aby_eqp_1g.texture 
 50 unit_models/_Units/aby/textures/aby_eqp_nm.texture 0 
 1 
@@ -5624,7 +5721,7 @@
 14 maori_spearmen 
 1 1 
 44 unit_models/_Units/bnw/maori_spear_lod0.mesh 20000 
-2 
+3 
 5 slave 
 52 unit_models/_Units/bnw/Textures/dayak_trible.texture 
 54 unit_models/_Units/bnw/Textures/dayak_trible_n.texture 
@@ -5633,11 +5730,18 @@
 52 unit_models/_Units/bnw/Textures/dayak_trible.texture 
 54 unit_models/_Units/bnw/Textures/dayak_trible_n.texture 
 48 unit_sprites/egypt_ZULU_FootA_Warrior_sprite.spr 
-2 
+4 lith 
+52 unit_models/_Units/bnw/Textures/dayak_trible.texture 
+54 unit_models/_Units/bnw/Textures/dayak_trible_n.texture 
+48 unit_sprites/egypt_ZULU_FootA_Warrior_sprite.spr 
+3 
 5 slave 
 53 unit_models/_Units/bnw/Textures/dayak_trible2.texture 
 55 unit_models/_Units/bnw/Textures/dayak_trible2_n.texture 0 
 4 merc 
+53 unit_models/_Units/bnw/Textures/dayak_trible2.texture 
+55 unit_models/_Units/bnw/Textures/dayak_trible2_n.texture 0 
+4 lith 
 53 unit_models/_Units/bnw/Textures/dayak_trible2.texture 
 55 unit_models/_Units/bnw/Textures/dayak_trible2_n.texture 0 
 1 
@@ -5650,7 +5754,7 @@
 16 maori_musketeers 
 1 1 
 48 unit_models/_Units/bnw/maori_musketeer_lod0.mesh 20000 
-2 
+3 
 5 slave 
 52 unit_models/_Units/bnw/Textures/dayak_trible.texture 
 54 unit_models/_Units/bnw/Textures/dayak_trible_n.texture 
@@ -5659,11 +5763,18 @@
 52 unit_models/_Units/bnw/Textures/dayak_trible.texture 
 54 unit_models/_Units/bnw/Textures/dayak_trible_n.texture 
 48 unit_sprites/egypt_ZULU_FootA_Warrior_sprite.spr 
-2 
+4 lith 
+52 unit_models/_Units/bnw/Textures/dayak_trible.texture 
+54 unit_models/_Units/bnw/Textures/dayak_trible_n.texture 
+48 unit_sprites/egypt_ZULU_FootA_Warrior_sprite.spr 
+3 
 5 slave 
 53 unit_models/_Units/bnw/Textures/dayak_trible2.texture 
 55 unit_models/_Units/bnw/Textures/dayak_trible2_n.texture 0 
 4 merc 
+53 unit_models/_Units/bnw/Textures/dayak_trible2.texture 
+55 unit_models/_Units/bnw/Textures/dayak_trible2_n.texture 0 
+4 lith 
 53 unit_models/_Units/bnw/Textures/dayak_trible2.texture 
 55 unit_models/_Units/bnw/Textures/dayak_trible2_n.texture 0 
 1 
@@ -5865,7 +5976,7 @@
 49 unit_models/_units/bnw/tibet_hero_guard_lod0.mesh 20000 
 49 unit_models/_units/bnw/tibet_hero_guard_lod0.mesh 20000 
 49 unit_models/_units/bnw/tibet_hero_guard_lod0.mesh 20000 
-2 
+3 
 4 merc 
 56 unit_models/_units/bnw/textures/tibet_hero_guard.texture 
 58 unit_models/_units/bnw/textures/tibet_hero_guard_n.texture 
@@ -5874,11 +5985,18 @@
 56 unit_models/_units/bnw/textures/tibet_hero_guard.texture 
 58 unit_models/_units/bnw/textures/tibet_hero_guard_n.texture 
 40 unit_sprites/england_Hobilars_sprite.spr 
-2 
+9 byzantium 
+56 unit_models/_units/bnw/textures/tibet_hero_guard.texture 
+58 unit_models/_units/bnw/textures/tibet_hero_guard_n.texture 
+40 unit_sprites/england_Hobilars_sprite.spr 
+3 
 4 merc 
 53 unit_models/_Units/bnw/textures/bq_pike_equip.texture 
 55 unit_models/_Units/bnw/textures/bq_pike_equip_n.texture 0 
 5 slave 
+53 unit_models/_Units/bnw/textures/bq_pike_equip.texture 
+55 unit_models/_Units/bnw/textures/bq_pike_equip_n.texture 0 
+9 byzantium 
 53 unit_models/_Units/bnw/textures/bq_pike_equip.texture 
 55 unit_models/_Units/bnw/textures/bq_pike_equip_n.texture 0 
 1 
@@ -6237,7 +6355,7 @@
 46 unit_models/_Units/bnw/taiping_blade_lod0.mesh 20000 
 46 unit_models/_Units/bnw/taiping_blade_lod0.mesh 20000 
 46 unit_models/_Units/bnw/taiping_blade_lod0.mesh 20000 
-2 
+3 
 5 slave 
 63 unit_models/_Units/bnw/textures/2taiping_heavy_infantry.texture 
 64 unit_models/_Units/bnw/textures/taiping_heavy_infantry_n.texture 
@@ -6246,11 +6364,18 @@
 63 unit_models/_Units/bnw/textures/2taiping_heavy_infantry.texture 
 64 unit_models/_Units/bnw/textures/taiping_heavy_infantry_n.texture 
 53 unit_sprites/sicily_Dismounted_Italian_MAA_sprite.spr 
-2 
+9 byzantium 
+63 unit_models/_Units/bnw/textures/2taiping_heavy_infantry.texture 
+64 unit_models/_Units/bnw/textures/taiping_heavy_infantry_n.texture 
+53 unit_sprites/sicily_Dismounted_Italian_MAA_sprite.spr 
+3 
 5 slave 
 62 unit_models/_Units/bnw/textures/cuifeng_infantry_equip.texture 
 64 unit_models/_Units/bnw/textures/cuifeng_infantry_equip_n.texture 0 
 4 merc 
+62 unit_models/_Units/bnw/textures/cuifeng_infantry_equip.texture 
+64 unit_models/_Units/bnw/textures/cuifeng_infantry_equip_n.texture 0 
+9 byzantium 
 62 unit_models/_Units/bnw/textures/cuifeng_infantry_equip.texture 
 64 unit_models/_Units/bnw/textures/cuifeng_infantry_equip_n.texture 0 
 1 
@@ -7031,7 +7156,7 @@
 43 unit_models/_Units/col/col_rec_1g_lod0.mesh 20000 
 43 unit_models/_Units/col/col_rec_1g_lod0.mesh 20000 
 43 unit_models/_Units/col/col_rec_1g_lod0.mesh 20000 
-5 
+6 
 8 scotland 
 50 unit_models/_Units/col/textures/col_rec_1g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
@@ -7052,7 +7177,11 @@
 50 unit_models/_Units/col/textures/col_rec_1g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
 46 unit_sprites/turks_me_spear_militia_sprite.spr 
-5 
+6 france 
+50 unit_models/_Units/col/textures/col_rec_1g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+46 unit_sprites/turks_me_spear_militia_sprite.spr 
+6 
 8 scotland 
 58 unit_models/_Units/attachments/textures/lat_gbfrxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
@@ -7066,6 +7195,9 @@
 58 unit_models/_Units/attachments/textures/lat_gbfrxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 5 slave 
+58 unit_models/_Units/attachments/textures/lat_gbfrxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+6 france 
 58 unit_models/_Units/attachments/textures/lat_gbfrxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 1 
@@ -7082,7 +7214,7 @@
 43 unit_models/_Units/par/par_mil_1g_lod0.mesh 20000 
 43 unit_models/_Units/par/par_mil_1g_lod0.mesh 20000 
 43 unit_models/_Units/par/par_mil_1g_lod0.mesh 20000 
-3 
+4 
 5 milan 
 50 unit_models/_Units/par/textures/par_mil_1g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
@@ -7095,7 +7227,11 @@
 50 unit_models/_Units/par/textures/par_mil_1g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
 41 unit_sprites/slave_Italian_MAA_sprite.spr 
-3 
+7 denmark 
+50 unit_models/_Units/par/textures/par_mil_1g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+41 unit_sprites/slave_Italian_MAA_sprite.spr 
+4 
 5 milan 
 58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
@@ -7103,6 +7239,9 @@
 58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 4 merc 
+58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+7 denmark 
 58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 1 
@@ -8491,7 +8630,7 @@
 21 moroccan_camel_gunner 
 1 1 
 48 unit_models/_Units/bnw/moroccan_gunner_lod0.mesh 20000 
-5 
+6 
 8 timurids 
 53 unit_models/_Units/bnw/textures/moroccan_timu.texture 
 53 unit_models/_Units/bnw/textures/moroccan_norm.texture 
@@ -8512,7 +8651,11 @@
 53 unit_models/_Units/bnw/textures/moroccan_timu.texture 
 53 unit_models/_Units/bnw/textures/moroccan_norm.texture 
 43 unit_sprites/moors_Camel_Gunners_sprite.spr 
-5 
+4 lith 
+53 unit_models/_Units/bnw/textures/moroccan_timu.texture 
+53 unit_models/_Units/bnw/textures/moroccan_norm.texture 
+43 unit_sprites/moors_Camel_Gunners_sprite.spr 
+6 
 8 timurids 
 55 unit_models/_Units/bnw/textures/arab_gear_egypt.texture 
 54 unit_models/_Units/bnw/textures/arab_gear_norm.texture 0 
@@ -8526,6 +8669,9 @@
 55 unit_models/_Units/bnw/textures/arab_gear_malib.texture 
 54 unit_models/_Units/bnw/textures/arab_gear_norm.texture 0 
 5 slave 
+54 unit_models/_Units/bnw/textures/arab_gear_merc.texture 
+54 unit_models/_Units/bnw/textures/arab_gear_norm.texture 0 
+4 lith 
 54 unit_models/_Units/bnw/textures/arab_gear_merc.texture 
 54 unit_models/_Units/bnw/textures/arab_gear_norm.texture 0 
 1 
@@ -8646,7 +8792,7 @@
 46 unit_models/_Units/bnw/light_cavalry_lod0.mesh 20000 
 46 unit_models/_Units/bnw/light_cavalry_lod0.mesh 20000 
 46 unit_models/_Units/bnw/light_cavalry_lod0.mesh 20000 
-4 
+5 
 4 lith 
 54 unit_models/_Units/bnw/textures/light_ethiopia.texture 
 50 unit_models/_Units/bnw/textures/light_norm.texture 
@@ -8663,7 +8809,11 @@
 54 unit_models/_Units/bnw/textures/light_ethiopia.texture 
 50 unit_models/_Units/bnw/textures/light_norm.texture 
 35 unit_sprites/tmp_cavalry_sprite.spr 
-4 
+6 golden 
+54 unit_models/_Units/bnw/textures/light_ethiopia.texture 
+50 unit_models/_Units/bnw/textures/light_norm.texture 
+35 unit_sprites/tmp_cavalry_sprite.spr 
+5 
 4 lith 
 53 unit_models/_Units/bnw/textures/gear_ethiopia.texture 
 49 unit_models/_Units/bnw/textures/gear_norm.texture 0 
@@ -8674,6 +8824,9 @@
 53 unit_models/_Units/bnw/textures/gear_ethiopia.texture 
 49 unit_models/_Units/bnw/textures/gear_norm.texture 0 
 5 slave 
+53 unit_models/_Units/bnw/textures/gear_ethiopia.texture 
+49 unit_models/_Units/bnw/textures/gear_norm.texture 0 
+6 golden 
 53 unit_models/_Units/bnw/textures/gear_ethiopia.texture 
 49 unit_models/_Units/bnw/textures/gear_norm.texture 0 
 1 
@@ -9213,7 +9366,7 @@
 15 ind_cannon_crew 
 1 1 
 45 unit_models/_units/bnw/indu_paobing_lod0.mesh 20000 
-5 
+7 
 5 bulga 
 55 unit_models/_units/bnw/textures/indu_milice_ear.texture 
 57 unit_models/_units/bnw/textures/indu_milice_ear_n.texture 
@@ -9234,7 +9387,15 @@
 55 unit_models/_units/bnw/textures/indu_milice_ear.texture 
 57 unit_models/_units/bnw/textures/indu_milice_ear_n.texture 
 44 unit_sprites/sicily_Dummy_NE_Crew_sprite.spr 
-5 
+8 scotland 
+55 unit_models/_units/bnw/textures/indu_milice_ear.texture 
+57 unit_models/_units/bnw/textures/indu_milice_ear_n.texture 
+44 unit_sprites/sicily_Dummy_NE_Crew_sprite.spr 
+6 venice 
+55 unit_models/_units/bnw/textures/indu_milice_ear.texture 
+57 unit_models/_units/bnw/textures/indu_milice_ear_n.texture 
+44 unit_sprites/sicily_Dummy_NE_Crew_sprite.spr 
+7 
 5 bulga 
 53 unit_models/_units/bnw/textures/eng_generalen.texture 
 55 unit_models/_units/bnw/textures/eng_generalen_n.texture 0 
@@ -9248,6 +9409,12 @@
 53 unit_models/_units/bnw/textures/eng_generalen.texture 
 55 unit_models/_units/bnw/textures/eng_generalen_n.texture 0 
 5 slave 
+53 unit_models/_units/bnw/textures/eng_generalen.texture 
+55 unit_models/_units/bnw/textures/eng_generalen_n.texture 0 
+8 scotland 
+53 unit_models/_units/bnw/textures/eng_generalen.texture 
+55 unit_models/_units/bnw/textures/eng_generalen_n.texture 0 
+6 venice 
 53 unit_models/_units/bnw/textures/eng_generalen.texture 
 55 unit_models/_units/bnw/textures/eng_generalen_n.texture 0 
 1 
@@ -9636,7 +9803,7 @@
 43 unit_models/_Units/uru/uru_inf_1g_lod0.mesh 20000 
 43 unit_models/_Units/uru/uru_inf_1g_lod0.mesh 20000 
 43 unit_models/_Units/uru/uru_inf_1g_lod0.mesh 20000 
-4 
+5 
 5 milan 
 50 unit_models/_Units/uru/textures/uru_inf_1g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
@@ -9653,7 +9820,11 @@
 50 unit_models/_Units/uru/textures/uru_inf_1g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
 41 unit_sprites/slave_Italian_MAA_sprite.spr 
-4 
+6 aztecs 
+50 unit_models/_Units/uru/textures/uru_inf_1g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+41 unit_sprites/slave_Italian_MAA_sprite.spr 
+5 
 5 milan 
 58 unit_models/_Units/attachments/textures/whi_spusxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
@@ -9664,6 +9835,9 @@
 58 unit_models/_Units/attachments/textures/whi_spusxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 9 portugala
+58 unit_models/_Units/attachments/textures/whi_spusxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+6 aztecs 
 58 unit_models/_Units/attachments/textures/whi_spusxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 1 
@@ -18539,7 +18713,7 @@
 44 unit_models/_Units/bnw/fra_general_lod0.mesh 20000 
 44 unit_models/_Units/bnw/fra_general_lod0.mesh 20000 
 44 unit_models/_Units/bnw/fra_general_lod0.mesh 20000 
-7 
+9 
 5 spain 
 57 unit_models/_Units/bnw/textures/fra_general_spain.texture 
 53 unit_models/_Units/bnw/textures/fra_general_n.texture 
@@ -18568,7 +18742,15 @@
 51 unit_models/_Units/bnw/textures/fra_general.texture 
 53 unit_models/_Units/bnw/textures/fra_general_n.texture 
 51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
-7 
+7 denmark 
+51 unit_models/_Units/bnw/textures/fra_general.texture 
+53 unit_models/_Units/bnw/textures/fra_general_n.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+7 hungary 
+51 unit_models/_Units/bnw/textures/fra_general.texture 
+53 unit_models/_Units/bnw/textures/fra_general_n.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+9 
 5 spain 
 53 unit_models/_Units/bnw/textures/fra_generalfr.texture 
 55 unit_models/_Units/bnw/textures/fra_generalfr_n.texture 0 
@@ -18588,6 +18770,12 @@
 53 unit_models/_Units/bnw/textures/fra_generalfr.texture 
 55 unit_models/_Units/bnw/textures/fra_generalfr_n.texture 0 
 5 slave 
+53 unit_models/_Units/bnw/textures/fra_generalfr.texture 
+55 unit_models/_Units/bnw/textures/fra_generalfr_n.texture 0 
+7 denmark 
+53 unit_models/_Units/bnw/textures/fra_generalfr.texture 
+55 unit_models/_Units/bnw/textures/fra_generalfr_n.texture 0 
+7 hungary 
 53 unit_models/_Units/bnw/textures/fra_generalfr.texture 
 55 unit_models/_Units/bnw/textures/fra_generalfr_n.texture 0 
 1 
@@ -18787,7 +18975,7 @@
 43 unit_models/_Units/usa/usa_nin_1g_lod0.mesh 20000 
 43 unit_models/_Units/usa/usa_nin_1g_lod0.mesh 20000 
 43 unit_models/_Units/usa/usa_nin_1g_lod0.mesh 20000 
-3 
+5 
 9 portugala 
 50 unit_models/_Units/usa/textures/usa_nat_1g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
@@ -18800,7 +18988,15 @@
 50 unit_models/_Units/usa/textures/usa_nat_1g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
 46 unit_sprites/england_Feudal_Knights_sprite.spr 
-3 
+7 england 
+50 unit_models/_Units/usa/textures/usa_nat_1g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+46 unit_sprites/england_Feudal_Knights_sprite.spr 
+4 lith 
+50 unit_models/_Units/usa/textures/usa_nat_1g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+46 unit_sprites/england_Feudal_Knights_sprite.spr 
+5 
 9 portugala 
 58 unit_models/_Units/attachments/textures/red_spusxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
@@ -18808,6 +19004,12 @@
 58 unit_models/_Units/attachments/textures/red_spusxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 5 slave 
+58 unit_models/_Units/attachments/textures/red_spusxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+7 england 
+58 unit_models/_Units/attachments/textures/red_spusxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+4 lith 
 58 unit_models/_Units/attachments/textures/red_spusxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 1 
@@ -19159,7 +19361,7 @@
 43 unit_models/_Units/usa/usa_nat_1g_lod0.mesh 20000 
 43 unit_models/_Units/usa/usa_nat_1g_lod0.mesh 20000 
 43 unit_models/_Units/usa/usa_nat_1g_lod0.mesh 20000 
-3 
+4 
 9 portugala 
 50 unit_models/_Units/usa/textures/usa_nat_1g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
@@ -19172,7 +19374,11 @@
 50 unit_models/_Units/usa/textures/usa_nat_1g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
 35 unit_sprites/tmp_cavalry_sprite.spr 
-3 
+4 lith 
+50 unit_models/_Units/usa/textures/usa_nat_1g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+35 unit_sprites/tmp_cavalry_sprite.spr 
+4 
 9 portugala 
 58 unit_models/_Units/attachments/textures/red_spusxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
@@ -19180,6 +19386,9 @@
 58 unit_models/_Units/attachments/textures/red_spusxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 5 slave 
+58 unit_models/_Units/attachments/textures/red_spusxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+4 lith 
 58 unit_models/_Units/attachments/textures/red_spusxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 1 
@@ -19256,7 +19465,7 @@
 16 african_spearmen 
 1 1 
 54 unit_models/_Units/bnw/makuria_levy_spearmen_lod0.mesh 20000 
-5 
+7 
 4 merc 
 54 unit_models/_Units/bnw/textures/makuria_levy_1.texture 
 61 unit_models/_Units/bnw/textures/makuria_levy_normal_1.texture 
@@ -19277,7 +19486,15 @@
 54 unit_models/_Units/bnw/textures/makuria_levy_1.texture 
 61 unit_models/_Units/bnw/textures/makuria_levy_normal_1.texture 
 45 unit_sprites/slave_Nubian_Spearmen_sprite.spr 
-5 
+6 france 
+54 unit_models/_Units/bnw/textures/makuria_levy_1.texture 
+61 unit_models/_Units/bnw/textures/makuria_levy_normal_1.texture 
+45 unit_sprites/slave_Nubian_Spearmen_sprite.spr 
+6 golden 
+54 unit_models/_Units/bnw/textures/makuria_levy_1.texture 
+61 unit_models/_Units/bnw/textures/makuria_levy_normal_1.texture 
+45 unit_sprites/slave_Nubian_Spearmen_sprite.spr 
+7 
 4 merc 
 67 unit_models/_Units/bnw/textures/makuria_levy_shields_diff_1.texture 
 67 unit_models/_Units/bnw/textures/makuria_levy_shields_norm_1.texture 0 
@@ -19291,6 +19508,12 @@
 67 unit_models/_Units/bnw/textures/makuria_levy_shields_diff_1.texture 
 67 unit_models/_Units/bnw/textures/makuria_levy_shields_norm_1.texture 0 
 6 aztecs 
+67 unit_models/_Units/bnw/textures/makuria_levy_shields_diff_1.texture 
+67 unit_models/_Units/bnw/textures/makuria_levy_shields_norm_1.texture 0 
+6 france 
+67 unit_models/_Units/bnw/textures/makuria_levy_shields_diff_1.texture 
+67 unit_models/_Units/bnw/textures/makuria_levy_shields_norm_1.texture 0 
+6 golden 
 67 unit_models/_Units/bnw/textures/makuria_levy_shields_diff_1.texture 
 67 unit_models/_Units/bnw/textures/makuria_levy_shields_norm_1.texture 0 
 1 
@@ -19303,7 +19526,7 @@
 12 aceh_warband 
 1 1 
 51 unit_models/_Units/bnw/aceh_regular_spear_lod0.mesh 20000 
-2 
+3 
 4 merc 
 52 unit_models/_Units/bnw/textures/yaqi_regular.texture 
 54 unit_models/_Units/bnw/textures/yaqi_regular_n.texture 
@@ -19312,11 +19535,18 @@
 52 unit_models/_Units/bnw/textures/yaqi_regular.texture 
 54 unit_models/_Units/bnw/textures/yaqi_regular_n.texture 
 45 unit_sprites/slave_Nubian_Spearmen_sprite.spr 
-2 
+5 bulga 
+52 unit_models/_Units/bnw/textures/yaqi_regular.texture 
+54 unit_models/_Units/bnw/textures/yaqi_regular_n.texture 
+45 unit_sprites/slave_Nubian_Spearmen_sprite.spr 
+3 
 4 merc 
 53 unit_models/_Units/bnw/textures/yaqi_regular2.texture 
 55 unit_models/_Units/bnw/textures/yaqi_regular2_n.texture 0 
 5 slave 
+53 unit_models/_Units/bnw/textures/yaqi_regular2.texture 
+55 unit_models/_Units/bnw/textures/yaqi_regular2_n.texture 0 
+5 bulga 
 53 unit_models/_Units/bnw/textures/yaqi_regular2.texture 
 55 unit_models/_Units/bnw/textures/yaqi_regular2_n.texture 0 
 1 
@@ -19329,7 +19559,7 @@
 9 aceh_gold 
 1 1 
 50 unit_models/_Units/bnw/gold_guard_lancer_lod0.mesh 20000 
-2 
+3 
 4 merc 
 57 unit_models/_Units/bnw/textures/yaqi_gold_warrior.texture 
 59 unit_models/_Units/bnw/textures/yaqi_gold_warrior_n.texture 
@@ -19338,11 +19568,18 @@
 57 unit_models/_Units/bnw/textures/yaqi_gold_warrior.texture 
 59 unit_models/_Units/bnw/textures/yaqi_gold_warrior_n.texture 
 45 unit_sprites/slave_Nubian_Spearmen_sprite.spr 
-2 
+5 bulga 
+57 unit_models/_Units/bnw/textures/yaqi_gold_warrior.texture 
+59 unit_models/_Units/bnw/textures/yaqi_gold_warrior_n.texture 
+45 unit_sprites/slave_Nubian_Spearmen_sprite.spr 
+3 
 4 merc 
 58 unit_models/_Units/bnw/textures/yaqi_gold_warrior2.texture 
 60 unit_models/_Units/bnw/textures/yaqi_gold_warrior2_n.texture 0 
 5 slave 
+58 unit_models/_Units/bnw/textures/yaqi_gold_warrior2.texture 
+60 unit_models/_Units/bnw/textures/yaqi_gold_warrior2_n.texture 0 
+5 bulga 
 58 unit_models/_Units/bnw/textures/yaqi_gold_warrior2.texture 
 60 unit_models/_Units/bnw/textures/yaqi_gold_warrior2_n.texture 0 
 1 
@@ -20727,7 +20964,7 @@
 43 unit_models/_Units/pru/pru_crb_3g_lod0.mesh 20000 
 43 unit_models/_Units/pru/pru_crb_3g_lod0.mesh 20000 
 43 unit_models/_Units/pru/pru_crb_3g_lod0.mesh 20000 
-4 
+5 
 3 hre 
 50 unit_models/_Units/pru/textures/pru_crb_3g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
@@ -20744,7 +20981,11 @@
 50 unit_models/_Units/pru/textures/pru_crb_3g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
 35 unit_sprites/tmp_cavalry_sprite.spr 
-4 
+6 poland 
+50 unit_models/_Units/pru/textures/pru_crb_3g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+35 unit_sprites/tmp_cavalry_sprite.spr 
+5 
 3 hre 
 58 unit_models/_Units/attachments/textures/whi_rugrxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
@@ -20755,6 +20996,9 @@
 58 unit_models/_Units/attachments/textures/whi_rugrxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 5 slave 
+58 unit_models/_Units/attachments/textures/whi_rugrxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+6 poland 
 58 unit_models/_Units/attachments/textures/whi_rugrxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 1 
@@ -21403,7 +21647,7 @@
 43 unit_models/_Units/ser/ser_inf_1g_lod0.mesh 20000 
 43 unit_models/_Units/ser/ser_inf_1g_lod0.mesh 20000 
 43 unit_models/_Units/ser/ser_inf_1g_lod0.mesh 20000 
-2 
+3 
 4 merc 
 50 unit_models/_Units/ser/textures/ser_inf_1g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
@@ -21412,11 +21656,18 @@
 50 unit_models/_Units/ser/textures/ser_inf_1g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
 51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
-2 
+6 russia 
+50 unit_models/_Units/ser/textures/ser_inf_1g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+3 
 4 merc 
 58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 5 slave 
+58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+6 russia 
 58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 1 
@@ -21809,7 +22060,7 @@
 15 sho_cannon_crew 
 1 1 
 44 unit_models/_Units/bnw/jp_earlyjpb_lod0.mesh 20000 
-2 
+3 
 12 papal_states 
 48 unit_models/_Units/bnw/textures/jap_eary.texture 
 50 unit_models/_Units/bnw/textures/jap_eary_n.texture 
@@ -21818,11 +22069,18 @@
 48 unit_models/_Units/bnw/textures/jap_eary.texture 
 50 unit_models/_Units/bnw/textures/jap_eary_n.texture 
 44 unit_sprites/slave_Aztec_Warriors_sprite.spr 
-2 
+9 byzantium 
+48 unit_models/_Units/bnw/textures/jap_eary.texture 
+50 unit_models/_Units/bnw/textures/jap_eary_n.texture 
+44 unit_sprites/slave_Aztec_Warriors_sprite.spr 
+3 
 12 papal_states 
 55 unit_models/_Units/bnw/textures/zuqingzhuangbei.texture 
 57 unit_models/_Units/bnw/textures/zuqingzhuangbei_n.texture 0 
 5 slave 
+55 unit_models/_Units/bnw/textures/zuqingzhuangbei.texture 
+57 unit_models/_Units/bnw/textures/zuqingzhuangbei_n.texture 0 
+9 byzantium 
 55 unit_models/_Units/bnw/textures/zuqingzhuangbei.texture 
 57 unit_models/_Units/bnw/textures/zuqingzhuangbei_n.texture 0 
 1 
@@ -22943,7 +23201,7 @@
 49 unit_models/bnw/masur_regular_muskeeter_lod0.mesh 625 
 49 unit_models/bnw/masur_regular_muskeeter_lod0.mesh 20000 
 49 unit_models/bnw/masur_regular_muskeeter_lod0.mesh 20000 
-5 
+6 
 6 golden 
 50 unit_models/bnw/textures/muskeeter_indians.texture 
 52 unit_models/bnw/textures/muskeeter_indians_n.texture 
@@ -22964,7 +23222,11 @@
 50 unit_models/bnw/textures/muskeeter_indians.texture 
 52 unit_models/bnw/textures/muskeeter_indians_n.texture 
 28 unit_sprites/gury_sprite.spr 
-5 
+4 lith 
+50 unit_models/bnw/textures/muskeeter_indians.texture 
+52 unit_models/bnw/textures/muskeeter_indians_n.texture 
+28 unit_sprites/gury_sprite.spr 
+6 
 6 golden 
 50 unit_models/bnw/textures/muskeeter_indians.texture 
 52 unit_models/bnw/textures/muskeeter_indians_n.texture 0 
@@ -22978,6 +23240,9 @@
 50 unit_models/bnw/textures/muskeeter_indians.texture 
 52 unit_models/bnw/textures/muskeeter_indians_n.texture 0 
 4 merc 
+50 unit_models/bnw/textures/muskeeter_indians.texture 
+52 unit_models/bnw/textures/muskeeter_indians_n.texture 0 
+4 lith 
 50 unit_models/bnw/textures/muskeeter_indians.texture 
 52 unit_models/bnw/textures/muskeeter_indians_n.texture 0 
 1 
@@ -23314,7 +23579,7 @@
 15 zul_cannon_crew 
 1 1 
 56 unit_models/_Units/bnw/ZULU_FootC_Warrior_crew_lod0.mesh 20000 
-2 
+4 
 5 slave 
 58 unit_models/_Units/bnw/Textures/BRZU_FootA_Warrior.texture 
 65 unit_models/_Units/bnw/Textures/ZULU_FootA_Warrior_normal.texture 
@@ -23323,11 +23588,25 @@
 58 unit_models/_Units/bnw/Textures/BRZU_FootA_Warrior.texture 
 65 unit_models/_Units/bnw/Textures/ZULU_FootA_Warrior_normal.texture 
 48 unit_sprites/egypt_ZULU_FootC_Warrior_sprite.spr 
-2 
+6 golden 
+58 unit_models/_Units/bnw/Textures/BRZU_FootA_Warrior.texture 
+65 unit_models/_Units/bnw/Textures/ZULU_FootA_Warrior_normal.texture 
+48 unit_sprites/egypt_ZULU_FootC_Warrior_sprite.spr 
+9 portugala 
+58 unit_models/_Units/bnw/Textures/BRZU_FootA_Warrior.texture 
+65 unit_models/_Units/bnw/Textures/ZULU_FootA_Warrior_normal.texture 
+48 unit_sprites/egypt_ZULU_FootC_Warrior_sprite.spr 
+4 
 5 slave 
 56 unit_models/_Units/bnw/Textures/EquipmentBRIT_li.texture 
 60 unit_models/_Units/bnw/Textures/EquipmentBRIT_normal.texture 0 
 4 lith 
+56 unit_models/_Units/bnw/Textures/EquipmentBRIT_li.texture 
+60 unit_models/_Units/bnw/Textures/EquipmentBRIT_normal.texture 0 
+6 golden 
+56 unit_models/_Units/bnw/Textures/EquipmentBRIT_li.texture 
+60 unit_models/_Units/bnw/Textures/EquipmentBRIT_normal.texture 0 
+9 portugala 
 56 unit_models/_Units/bnw/Textures/EquipmentBRIT_li.texture 
 60 unit_models/_Units/bnw/Textures/EquipmentBRIT_normal.texture 0 
 1 
@@ -23685,7 +23964,7 @@
 14 korean_archers 
 1 1 
 51 unit_models/_units/bnw/korea_bow_infantry_lod0.mesh 20000 
-2
+3
 4 merc 
 54 unit_models/_units/bnw/textures/korea_infantry.texture 
 56 unit_models/_units/bnw/textures/korea_infantry_n.texture 
@@ -23694,11 +23973,18 @@
 54 unit_models/_units/bnw/textures/korea_infantry.texture 
 56 unit_models/_units/bnw/textures/korea_infantry_n.texture 
 48 unit_sprites/moors_Desert_Archers_ug1_sprite.spr 
-2
+9 byzantium
+54 unit_models/_units/bnw/textures/korea_infantry.texture 
+56 unit_models/_units/bnw/textures/korea_infantry_n.texture 
+48 unit_sprites/moors_Desert_Archers_ug1_sprite.spr 
+3
 4 merc 
 56 unit_models/_units/bnw/textures/Korea_pike_equip.texture 
 58 unit_models/_units/bnw/textures/Korea_pike_equip_n.texture 0 
 5 slave
+56 unit_models/_units/bnw/textures/Korea_pike_equip.texture 
+58 unit_models/_units/bnw/textures/Korea_pike_equip_n.texture 0 
+9 byzantium
 56 unit_models/_units/bnw/textures/Korea_pike_equip.texture 
 58 unit_models/_units/bnw/textures/Korea_pike_equip_n.texture 0 
 1 
@@ -23712,7 +23998,7 @@
 10 korean_cav 
 1 1 
 52 unit_models/_units/bnw/korea_empire_qibing_lod0.mesh 20000 
-2 
+3 
 4 merc 
 55 unit_models/_units/bnw/textures/korea_empire_qo.texture 
 57 unit_models/_units/bnw/textures/korea_empire_qo_n.texture 
@@ -23721,11 +24007,18 @@
 55 unit_models/_units/bnw/textures/korea_empire_qo.texture 
 57 unit_models/_units/bnw/textures/korea_empire_qo_n.texture 
 39 unit_sprites/turks_Turkomans_sprite.spr 
-2 
+9 byzantium 
+55 unit_models/_units/bnw/textures/korea_empire_qo.texture 
+57 unit_models/_units/bnw/textures/korea_empire_qo_n.texture 
+39 unit_sprites/turks_Turkomans_sprite.spr 
+3 
 4 merc 
 53 unit_models/_units/bnw/textures/chaoxqib_wuqi.texture 
 55 unit_models/_units/bnw/textures/chaoxqib_wuqi_n.texture 0 
 5 slave 
+53 unit_models/_units/bnw/textures/chaoxqib_wuqi.texture 
+55 unit_models/_units/bnw/textures/chaoxqib_wuqi_n.texture 0 
+9 byzantium 
 53 unit_models/_units/bnw/textures/chaoxqib_wuqi.texture 
 55 unit_models/_units/bnw/textures/chaoxqib_wuqi_n.texture 0 
 1 
@@ -23739,7 +24032,7 @@
 13 korean_rifles 
 1 1 
 50 unit_models/_units/bnw/korea_empire_army_lod0.mesh 20000 
-2 
+3 
 4 merc 
 57 unit_models/_units/bnw/textures/korea_empire_army.texture 
 59 unit_models/_units/bnw/textures/korea_empire_army_n.texture 
@@ -23748,11 +24041,18 @@
 57 unit_models/_units/bnw/textures/korea_empire_army.texture 
 59 unit_models/_units/bnw/textures/korea_empire_army_n.texture 
 46 unit_sprites/merc_Afghan_Javelinmen_sprite.spr 
-2 
+9 byzantium 
+57 unit_models/_units/bnw/textures/korea_empire_army.texture 
+59 unit_models/_units/bnw/textures/korea_empire_army_n.texture 
+46 unit_sprites/merc_Afghan_Javelinmen_sprite.spr 
+3 
 4 merc 
 58 unit_models/_units/bnw/textures/korea_empire_army2.texture 
 60 unit_models/_units/bnw/textures/korea_empire_army2_n.texture 0 
 5 slave 
+58 unit_models/_units/bnw/textures/korea_empire_army2.texture 
+60 unit_models/_units/bnw/textures/korea_empire_army2_n.texture 0 
+9 byzantium 
 58 unit_models/_units/bnw/textures/korea_empire_army2.texture 
 60 unit_models/_units/bnw/textures/korea_empire_army2_n.texture 0 
 1 
@@ -25197,7 +25497,7 @@
 9 papa_bows 
 1 1 
 45 unit_models/_Units/bnw/pabua_hunter_lod0.mesh 20000 
-2 
+3 
 5 slave 
 52 unit_models/_Units/bnw/textures/pabua_hunter.texture 
 54 unit_models/_Units/bnw/textures/pabua_hunter_n.texture 
@@ -25206,11 +25506,18 @@
 52 unit_models/_Units/bnw/textures/pabua_hunter.texture 
 54 unit_models/_Units/bnw/textures/pabua_hunter_n.texture 
 46 unit_sprites/mongols_mon_horchi_inf_sprite.spr 
-2 
+4 lith 
+52 unit_models/_Units/bnw/textures/pabua_hunter.texture 
+54 unit_models/_Units/bnw/textures/pabua_hunter_n.texture 
+46 unit_sprites/mongols_mon_horchi_inf_sprite.spr 
+3 
 5 slave 
 52 unit_models/_Units/bnw/textures/pabua_hunter.texture 
 54 unit_models/_Units/bnw/textures/pabua_hunter_n.texture 0 
 4 merc 
+52 unit_models/_Units/bnw/textures/pabua_hunter.texture 
+54 unit_models/_Units/bnw/textures/pabua_hunter_n.texture 0 
+4 lith 
 52 unit_models/_Units/bnw/textures/pabua_hunter.texture 
 54 unit_models/_Units/bnw/textures/pabua_hunter_n.texture 0 
 1 
@@ -25899,7 +26206,7 @@
 9 russia_qi 
 1 1 
 46 unit_models/_Units/bnw/russia_qishou_lod0.mesh 20000 
-11
+12
 6 russia 
 52 unit_models/_Units/bnw/textures/russian_arts.texture 
 54 unit_models/_Units/bnw/textures/russian_arts_n.texture 0 
@@ -25933,7 +26240,10 @@
 5 slave 
 52 unit_models/_Units/bnw/textures/russian_arts.texture 
 54 unit_models/_Units/bnw/textures/russian_arts_n.texture 0 
-11 
+6 poland 
+52 unit_models/_Units/bnw/textures/russian_arts.texture 
+54 unit_models/_Units/bnw/textures/russian_arts_n.texture 0 
+12 
 6 russia 
 52 unit_models/_Units/bnw/textures/russian_arts.texture 
 54 unit_models/_Units/bnw/textures/russian_arts_n.texture 0 
@@ -25965,6 +26275,9 @@
 55 unit_models/_Units/bnw/textures/russian_arts_eg.texture 
 54 unit_models/_Units/bnw/textures/russian_arts_n.texture 0 
 5 slave 
+52 unit_models/_Units/bnw/textures/russian_arts.texture 
+54 unit_models/_Units/bnw/textures/russian_arts_n.texture 0 
+6 poland 
 52 unit_models/_Units/bnw/textures/russian_arts.texture 
 54 unit_models/_Units/bnw/textures/russian_arts_n.texture 0 
 4 
@@ -27178,7 +27491,7 @@
 43 unit_models/_Units/por/por_col_2g_lod0.mesh 20000 
 43 unit_models/_Units/por/por_col_2g_lod0.mesh 20000 
 43 unit_models/_Units/por/por_col_2g_lod0.mesh 20000 
-2 
+3 
 4 merc 
 50 unit_models/_Units/por/textures/por_col_2g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
@@ -27187,11 +27500,18 @@
 50 unit_models/_Units/por/textures/por_col_2g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
 51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
-2 
+6 poland 
+50 unit_models/_Units/por/textures/por_col_2g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+3 
 4 merc 
 58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 5 slave 
+58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+6 poland 
 58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 1 
@@ -27823,7 +28143,7 @@
 43 unit_models/_Units/off/shk_off_1g_lod0.mesh 20000 
 43 unit_models/_Units/off/shk_off_1g_lod0.mesh 20000 
 43 unit_models/_Units/off/shk_off_1g_lod0.mesh 20000 
-8 
+13 
 8 portugal 
 50 unit_models/_Units/off/textures/net_off_1g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
@@ -27856,7 +28176,27 @@
 50 unit_models/_Units/off/textures/spa_off_1g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
 51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
-8 
+6 aztecs 
+50 unit_models/_Units/off/textures/spa_off_1g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+7 denmark 
+50 unit_models/_Units/off/textures/spa_off_1g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+6 france 
+50 unit_models/_Units/off/textures/spa_off_1g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+6 poland 
+50 unit_models/_Units/off/textures/spa_off_1g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+6 russia 
+50 unit_models/_Units/off/textures/spa_off_1g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+13 
 8 portugal 
 58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
@@ -27879,6 +28219,21 @@
 58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 5 slave 
+58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+6 aztecs 
+58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+7 denmark 
+58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+6 france 
+58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+6 poland 
+58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+6 russia 
 58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 4 
@@ -29069,7 +29424,7 @@
 43 unit_models/_Units/nej/nej_inf_1g_lod0.mesh 20000 
 43 unit_models/_Units/nej/nej_inf_1g_lod0.mesh 20000 
 43 unit_models/_Units/nej/nej_inf_1g_lod0.mesh 20000 
-4 
+5 
 4 lith 
 50 unit_models/_Units/nej/textures/nej_inf_1g.texture 
 52 unit_models/_Units/nej/textures/nej_inf_1g_n.texture 
@@ -29086,7 +29441,11 @@
 50 unit_models/_Units/nej/textures/nej_inf_1g.texture 
 52 unit_models/_Units/nej/textures/nej_inf_1g_n.texture 
 51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
-4 
+5 moors 
+50 unit_models/_Units/nej/textures/nej_inf_1g.texture 
+52 unit_models/_Units/nej/textures/nej_inf_1g_n.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+5 
 4 lith 
 58 unit_models/_Units/attachments/textures/per_tribal.texture 
 60 unit_models/_Units/attachments/textures/per_tribal_n.texture 0 
@@ -29097,6 +29456,9 @@
 58 unit_models/_Units/attachments/textures/per_tribal.texture 
 60 unit_models/_Units/attachments/textures/per_tribal_n.texture 0 
 5 slave 
+58 unit_models/_Units/attachments/textures/per_tribal.texture 
+60 unit_models/_Units/attachments/textures/per_tribal_n.texture 0 
+5 moors 
 58 unit_models/_Units/attachments/textures/per_tribal.texture 
 60 unit_models/_Units/attachments/textures/per_tribal_n.texture 0 
 1 
@@ -43689,7 +44051,7 @@
 43 unit_models/_Units/mex/mex_ber_1g_lod0.mesh 20000 
 43 unit_models/_Units/mex/mex_ber_1g_lod0.mesh 20000 
 43 unit_models/_Units/mex/mex_ber_1g_lod0.mesh 20000 
-2 
+3 
 8 scotland 
 50 unit_models/_Units/mex/textures/mex_ber_1g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
@@ -43698,11 +44060,18 @@
 50 unit_models/_Units/mex/textures/mex_ber_1g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
 51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
-2 
+7 denmark 
+50 unit_models/_Units/mex/textures/mex_ber_1g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+3 
 8 scotland 
 58 unit_models/_Units/attachments/textures/lat_gbfrxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 5 slave 
+58 unit_models/_Units/attachments/textures/lat_gbfrxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+7 denmark 
 58 unit_models/_Units/attachments/textures/lat_gbfrxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 1 
@@ -43746,7 +44115,7 @@
 19 mex_standard_bearer
 1 1
 52 unit_models/_Units/off/mex_standard_bearer_lod0.mesh 20000
-2
+3
 8 scotland
 59 unit_models/_Units/bnw/textures/mex_standard_bearer.texture
 58 unit_models/_Units/attachments/textures/blank_norm.texture
@@ -43755,11 +44124,18 @@
 59 unit_models/_Units/bnw/textures/mex_standard_bearer.texture
 58 unit_models/_Units/attachments/textures/blank_norm.texture
 41 unit_sprites/milan_Italian_MAA_sprite.spr
-2
+7 denmark
+59 unit_models/_Units/bnw/textures/mex_standard_bearer.texture
+58 unit_models/_Units/attachments/textures/blank_norm.texture
+41 unit_sprites/milan_Italian_MAA_sprite.spr
+3
 8 scotland
 57 unit_models/_Units/bnw/textures/mex_standard_flag.texture
 59 unit_models/_Units/bnw/textures/mex_standard_flag_n.texture 0
 5 slave
+57 unit_models/_Units/bnw/textures/mex_standard_flag.texture
+59 unit_models/_Units/bnw/textures/mex_standard_flag_n.texture 0
+7 denmark
 57 unit_models/_Units/bnw/textures/mex_standard_flag.texture
 59 unit_models/_Units/bnw/textures/mex_standard_flag_n.texture 0
 4
@@ -48202,7 +48578,7 @@
 43 unit_models/_Units/ott/ott_egy_1g_lod0.mesh 20000 
 43 unit_models/_Units/ott/ott_egy_1g_lod0.mesh 20000 
 43 unit_models/_Units/ott/ott_egy_1g_lod0.mesh 20000 
-3 
+4 
 5 turks 
 50 unit_models/_Units/ott/textures/ott_egy_1g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
@@ -48215,7 +48591,11 @@
 50 unit_models/_Units/ott/textures/ott_egy_1g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
 51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
-3 
+6 golden 
+50 unit_models/_Units/ott/textures/ott_egy_1g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+4 
 5 turks 
 58 unit_models/_Units/attachments/textures/per_rugbxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
@@ -48223,6 +48603,9 @@
 58 unit_models/_Units/attachments/textures/per_rugbxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 4 merc 
+58 unit_models/_Units/attachments/textures/per_rugbxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+6 golden 
 58 unit_models/_Units/attachments/textures/per_rugbxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 1 
@@ -48240,7 +48623,7 @@
 43 unit_models/_Units/pru/pru_ask_3g_lod0.mesh 20000 
 43 unit_models/_Units/pru/pru_ask_3g_lod0.mesh 20000 
 43 unit_models/_Units/pru/pru_ask_3g_lod0.mesh 20000 
-6 
+10 
 3 hre 
 50 unit_models/_Units/pru/textures/pru_ask_3g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
@@ -48265,7 +48648,23 @@
 50 unit_models/_Units/pru/textures/pru_ask_3g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
 51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
-6 
+6 france 
+50 unit_models/_Units/pru/textures/pru_ask_3g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+4 lith 
+50 unit_models/_Units/pru/textures/pru_ask_3g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+6 poland 
+50 unit_models/_Units/pru/textures/pru_ask_3g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+9 portugala 
+50 unit_models/_Units/pru/textures/pru_ask_3g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+10 
 3 hre 
 58 unit_models/_Units/attachments/textures/afr_grfrgb.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
@@ -48282,6 +48681,18 @@
 58 unit_models/_Units/attachments/textures/afr_grfrgb.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 4 merc 
+58 unit_models/_Units/attachments/textures/afr_grfrgb.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+6 france 
+58 unit_models/_Units/attachments/textures/afr_grfrgb.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+4 lith 
+58 unit_models/_Units/attachments/textures/afr_grfrgb.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+6 poland 
+58 unit_models/_Units/attachments/textures/afr_grfrgb.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+9 portugala 
 58 unit_models/_Units/attachments/textures/afr_grfrgb.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 1 
@@ -48896,7 +49307,7 @@
 47 unit_models/_Units/bnw/yaqi_muskeeter_lod0.mesh 20000 
 47 unit_models/_Units/bnw/yaqi_muskeeter_lod0.mesh 20000 
 47 unit_models/_Units/bnw/yaqi_muskeeter_lod0.mesh 20000 
-3 
+4 
 8 portugal 
 48 unit_models/_Units/bnw/textures/yaqi_inf.texture 
 50 unit_models/_Units/bnw/textures/yaqi_inf_n.texture 
@@ -48909,7 +49320,11 @@
 48 unit_models/_Units/bnw/textures/yaqi_inf.texture 
 50 unit_models/_Units/bnw/textures/yaqi_inf_n.texture 
 51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
-3 
+5 bulga 
+48 unit_models/_Units/bnw/textures/yaqi_inf.texture 
+50 unit_models/_Units/bnw/textures/yaqi_inf_n.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+4 
 8 portugal 
 48 unit_models/_Units/bnw/textures/yaqi_inf.texture 
 50 unit_models/_Units/bnw/textures/yaqi_inf_n.texture 0 
@@ -48917,6 +49332,9 @@
 48 unit_models/_Units/bnw/textures/yaqi_inf.texture 
 50 unit_models/_Units/bnw/textures/yaqi_inf_n.texture 0 
 5 slave 
+48 unit_models/_Units/bnw/textures/yaqi_inf.texture 
+50 unit_models/_Units/bnw/textures/yaqi_inf_n.texture 0 
+5 bulga 
 48 unit_models/_Units/bnw/textures/yaqi_inf.texture 
 50 unit_models/_Units/bnw/textures/yaqi_inf_n.texture 0 
 1 
@@ -49355,7 +49773,7 @@
 43 unit_models/_Units/aus/aus_pol_1g_lod0.mesh 20000 
 43 unit_models/_Units/aus/aus_pol_1g_lod0.mesh 20000 
 43 unit_models/_Units/aus/aus_pol_1g_lod0.mesh 20000 
-2 
+5 
 4 merc 
 50 unit_models/_Units/aus/textures/aus_pol_1g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
@@ -49364,11 +49782,32 @@
 50 unit_models/_Units/aus/textures/aus_pol_1g.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 
 51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
-2 
+6 france 
+50 unit_models/_Units/aus/textures/aus_pol_1g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+3 hre 
+50 unit_models/_Units/aus/textures/aus_pol_1g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+7 hungary 
+50 unit_models/_Units/aus/textures/aus_pol_1g.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+5 
 4 merc 
 58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 5 slave 
+58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+6 france 
+58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+3 hre 
+58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
+58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
+7 hungary 
 58 unit_models/_Units/attachments/textures/whi_gbfrxx.texture 
 58 unit_models/_Units/attachments/textures/blank_norm.texture 0 
 1 
@@ -49539,7 +49978,7 @@
 19 ssk_zulu_rifles_fa3 
 1 1 
 51 unit_models/_Units/bnw/ZULU_FootC_Warrior_lod0.mesh 20000 
-4 
+8 
 5 slave 
 58 unit_models/_Units/bnw/Textures/BRZU_FootA_Warrior.texture 
 65 unit_models/_Units/bnw/Textures/ZULU_FootA_Warrior_normal.texture 
@@ -49556,7 +49995,23 @@
 58 unit_models/_Units/bnw/Textures/BRZU_FootA_Warrior.texture 
 65 unit_models/_Units/bnw/Textures/ZULU_FootA_Warrior_normal.texture 
 48 unit_sprites/egypt_ZULU_FootC_Warrior_sprite.spr 
-4 
+6 france 
+58 unit_models/_Units/bnw/Textures/BRZU_FootA_Warrior.texture 
+65 unit_models/_Units/bnw/Textures/ZULU_FootA_Warrior_normal.texture 
+48 unit_sprites/egypt_ZULU_FootC_Warrior_sprite.spr 
+6 golden 
+58 unit_models/_Units/bnw/Textures/BRZU_FootA_Warrior.texture 
+65 unit_models/_Units/bnw/Textures/ZULU_FootA_Warrior_normal.texture 
+48 unit_sprites/egypt_ZULU_FootC_Warrior_sprite.spr 
+5 moors 
+58 unit_models/_Units/bnw/Textures/BRZU_FootA_Warrior.texture 
+65 unit_models/_Units/bnw/Textures/ZULU_FootA_Warrior_normal.texture 
+48 unit_sprites/egypt_ZULU_FootC_Warrior_sprite.spr 
+9 portugala 
+58 unit_models/_Units/bnw/Textures/BRZU_FootA_Warrior.texture 
+65 unit_models/_Units/bnw/Textures/ZULU_FootA_Warrior_normal.texture 
+48 unit_sprites/egypt_ZULU_FootC_Warrior_sprite.spr 
+8 
 5 slave 
 53 unit_models/_Units/bnw/Textures/EquipmentBRIT.texture 
 60 unit_models/_Units/bnw/Textures/EquipmentBRIT_normal.texture 0 
@@ -49567,6 +50022,18 @@
 53 unit_models/_Units/bnw/Textures/EquipmentBRIT.texture 
 60 unit_models/_Units/bnw/Textures/EquipmentBRIT_normal.texture 0 
 6 aztecs 
+53 unit_models/_Units/bnw/Textures/EquipmentBRIT.texture 
+60 unit_models/_Units/bnw/Textures/EquipmentBRIT_normal.texture 0 
+6 france 
+53 unit_models/_Units/bnw/Textures/EquipmentBRIT.texture 
+60 unit_models/_Units/bnw/Textures/EquipmentBRIT_normal.texture 0 
+6 golden 
+53 unit_models/_Units/bnw/Textures/EquipmentBRIT.texture 
+60 unit_models/_Units/bnw/Textures/EquipmentBRIT_normal.texture 0 
+5 moors 
+53 unit_models/_Units/bnw/Textures/EquipmentBRIT.texture 
+60 unit_models/_Units/bnw/Textures/EquipmentBRIT_normal.texture 0 
+9 portugala 
 53 unit_models/_Units/bnw/Textures/EquipmentBRIT.texture 
 60 unit_models/_Units/bnw/Textures/EquipmentBRIT_normal.texture 0 
 1 
@@ -49920,7 +50387,7 @@
 52 unit_models/_Units/bnw/aceh_regular_aquest_lod0.mesh 20000 
 52 unit_models/_Units/bnw/aceh_regular_aquest_lod0.mesh 20000 
 52 unit_models/_Units/bnw/aceh_regular_aquest_lod0.mesh 20000 
-3 
+5 
 3 cru 
 53 unit_models/_Units/bnw/textures/yaqi_regular2.texture 
 55 unit_models/_Units/bnw/textures/yaqi_regular2_n.texture 
@@ -49933,7 +50400,15 @@
 53 unit_models/_Units/bnw/textures/yaqi_regular2.texture 
 55 unit_models/_Units/bnw/textures/yaqi_regular2_n.texture 
 51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
-3 
+5 bulga 
+53 unit_models/_Units/bnw/textures/yaqi_regular2.texture 
+55 unit_models/_Units/bnw/textures/yaqi_regular2_n.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+4 lith 
+53 unit_models/_Units/bnw/textures/yaqi_regular2.texture 
+55 unit_models/_Units/bnw/textures/yaqi_regular2_n.texture 
+51 unit_sprites/milan_Dummy_EN_Spearmen_ug1_sprite.spr 
+5 
 3 cru 
 53 unit_models/_Units/bnw/textures/yaqi_regular2.texture 
 55 unit_models/_Units/bnw/textures/yaqi_regular2_n.texture 0 
@@ -49941,6 +50416,12 @@
 53 unit_models/_Units/bnw/textures/yaqi_regular2.texture 
 55 unit_models/_Units/bnw/textures/yaqi_regular2_n.texture 0 
 4 merc 
+53 unit_models/_Units/bnw/textures/yaqi_regular2.texture 
+55 unit_models/_Units/bnw/textures/yaqi_regular2_n.texture 0 
+5 bulga 
+53 unit_models/_Units/bnw/textures/yaqi_regular2.texture 
+55 unit_models/_Units/bnw/textures/yaqi_regular2_n.texture 0 
+4 lith 
 53 unit_models/_Units/bnw/textures/yaqi_regular2.texture 
 55 unit_models/_Units/bnw/textures/yaqi_regular2_n.texture 0 
 1 
@@ -50148,7 +50629,7 @@
 46 unit_models/_Units/bnw/taiping_guner_lod0.mesh 20000 
 46 unit_models/_Units/bnw/taiping_guner_lod0.mesh 20000 
 46 unit_models/_Units/bnw/taiping_guner_lod0.mesh 20000 
-2 
+3 
 5 slave 
 56 unit_models/_Units/bnw/textures/taiping_infantry.texture 
 58 unit_models/_Units/bnw/textures/taiping_infantry_n.texture 
@@ -50157,11 +50638,18 @@
 56 unit_models/_Units/bnw/textures/taiping_infantry.texture 
 58 unit_models/_Units/bnw/textures/taiping_infantry_n.texture 
 49 unit_sprites/papal_states_Arquebusiers_sprite.spr 
-2 
+9 byzantium 
+56 unit_models/_Units/bnw/textures/taiping_infantry.texture 
+58 unit_models/_Units/bnw/textures/taiping_infantry_n.texture 
+49 unit_sprites/papal_states_Arquebusiers_sprite.spr 
+3 
 5 slave 
 52 unit_models/_Units/bnw/textures/EquipementUS.texture 
 59 unit_models/_Units/bnw/textures/EquipementUS_normal.texture 0 
 4 merc 
+52 unit_models/_Units/bnw/textures/EquipementUS.texture 
+59 unit_models/_Units/bnw/textures/EquipementUS_normal.texture 0 
+9 byzantium 
 52 unit_models/_Units/bnw/textures/EquipementUS.texture 
 59 unit_models/_Units/bnw/textures/EquipementUS_normal.texture 0 
 1 
