@@ -2,62 +2,57 @@
     {
         "path":  "binkw32.dll",
         "bytes":  203864,
-        "sha256":  "b4715889bee758b383bafb85a4af083dea56ff19bae1bb6a6f360f746a43a12b"
+        "sha256":  "3e074cb5d2cd1427bdfe7a26120a4c9ed4e3f7c8d1ae0b19a2ea9cef106b4ffd"
     },
     {
         "path":  "binkw64.dll",
         "bytes":  318552,
-        "sha256":  "eb060cd15237ebe23a4a759c829c4cc6eeacdea8c1d480e2460ae05907c9b3a4"
+        "sha256":  "b2688801aa1fbbe4596a3548d64a82a181e4dce7a4fb1c4bc5d81f44c45a7c63"
     },
     {
         "path":  "concrt140.dll",
         "bytes":  376264,
-        "sha256":  "388f2911d3fce446de0bcff69345505e7863c6358dfcbe3cf57d02779891df7a"
+        "sha256":  "6c78c727906c66f3be7aa468aaedb3a7f209c7675ffa821d603864d1796fb739"
     },
     {
         "path":  "D3DCompiler_43.dll",
         "bytes":  2536968,
-        "sha256":  "4e3610329bf2fc583ef561d1b755d659503178ac06b710c429a298aa0a3794a1"
+        "sha256":  "7a998710e667dc6897ae50c32e2cdb2d05e5c01bf692951f28119d4e8f8743d6"
     },
     {
         "path":  "d3dx10_43.dll",
         "bytes":  522272,
-        "sha256":  "4d5339d4a518cc5062016a7d549141bf4ca20017e35b9958b4123b2bccfee447"
+        "sha256":  "0057f21d3c3d43f96751329b54aaf75578d97a15a55356bee013a248a377cbc4"
     },
     {
         "path":  "d3dx10d_43.dll",
         "bytes":  579592,
-        "sha256":  "a1b9cde6763edce9a7509fad033a3eded05ff3f7cb5975605072014ff63406b5"
+        "sha256":  "7f1671bb2966886d78fd0aa47f4582e33ca8ab8242710d9b5d373e562743724e"
     },
     {
         "path":  "d3dx11_43.dll",
         "bytes":  287776,
-        "sha256":  "532e7548eccee34f8d88fd8e48b116ac13e52e445bb14458662c253514d3b053"
+        "sha256":  "ab9fa39a35653e5fcaf52cc539c2fcce4431d8765489eb692afbf91606842297"
     },
     {
         "path":  "d3dx11d_43.dll",
         "bytes":  318984,
-        "sha256":  "6168bcdd95b2d9462e378ed1ecbd6d78945601264374bf21afc43733068ad22a"
+        "sha256":  "1b085b5da49ee3e981bb88dd64c26e1338c591b5300ed114689d29b4eb23d230"
     },
     {
         "path":  "d3dx9_43.dll",
         "bytes":  2412040,
-        "sha256":  "ab5c7b367f8652a8d51a87a3ea73ea9b9367ef4d9c63b3388c5ab2fdad6d9cda"
+        "sha256":  "3cf55848400c6a980e7c24eb5a2b9aa6b742401e89e634ed68535e6d88906192"
     },
     {
         "path":  "d3dx9d_43.dll",
         "bytes":  2697736,
-        "sha256":  "108519990ca1a4add764fccf5040feac40acd876d26a80ff6494812ec0a434a2"
+        "sha256":  "3ae47231604278a22199542a34dd0d4f0949d2cc7929459b7a3690e2796cc717"
     },
     {
-        "path":  "data/animations/dismount/dismount_pack.dat",
-        "bytes":  1147928,
-        "sha256":  "f607a4d216a79f83178cf94ea11411339f514a9ce1a80fb88cab23cb3deabed9"
-    },
-    {
-        "path":  "data/animations/dismount/dismount_pack.idx",
-        "bytes":  3818,
-        "sha256":  "3eeb66ba40888de922232cdd09dad477835c1863ad0ea39d1ea04cbfef9b66e5"
+        "path":  "data/descr_aerial_map_ex.txt",
+        "bytes":  10549,
+        "sha256":  "3c68494f73e3539d6f9c17991f0175e2640aa1b0ab6ed8e50d14a9f2966734f2"
     },
     {
         "path":  "data/descr_aerial_map_ground_types.txt",
@@ -91,8 +86,8 @@
     },
     {
         "path":  "data/descr_campaign_ai_db_ex.xml",
-        "bytes":  73965,
-        "sha256":  "6305ae0f4c3cef435d151e04c51045b94991c9ee058a28249edd54c49141459a"
+        "bytes":  92346,
+        "sha256":  "943d76a908be7df99b0e31433085302f85418174825fd848c53a853b55ee335c"
     },
     {
         "path":  "data/descr_campfires_brasiers.txt",
@@ -101,8 +96,8 @@
     },
     {
         "path":  "data/descr_caps_ex.txt",
-        "bytes":  10640,
-        "sha256":  "007c17120a22784734e75aed91a48b8a522facf2de5a918e2378336c66f25a37"
+        "bytes":  10749,
+        "sha256":  "79462ed983d68cf9bc36cbb19f857bc2f858de2cc04ffff9a088d82bb6744aef"
     },
     {
         "path":  "data/descr_climates.txt",
@@ -136,8 +131,8 @@
     },
     {
         "path":  "data/descr_ex.txt",
-        "bytes":  13436,
-        "sha256":  "23d0a848f3cb1ca6bac6776ace61f1d4afab01b849354c1f10b58fced5a7851b"
+        "bytes":  15204,
+        "sha256":  "332ff683f5e1bc31206465bed08cfef52d3b30b89555d25d3487c748cacd5f5b"
     },
     {
         "path":  "data/descr_faction_standing.txt",
@@ -153,6 +148,11 @@
         "path":  "data/descr_font_db.txt",
         "bytes":  746,
         "sha256":  "38ee8469a7338012359b01edecdedb4cde343dfbc2abc7c434ce02c9d875b1d4"
+    },
+    {
+        "path":  "data/descr_font_db_ex.txt",
+        "bytes":  2130,
+        "sha256":  "e996c58609fe3fa3a70b4358306dabc3a29edb640d5ad4c7c566ca00c40897d1"
     },
     {
         "path":  "data/descr_formations_ai.txt",
@@ -173,6 +173,11 @@
         "path":  "data/descr_pathfinding.txt",
         "bytes":  9343,
         "sha256":  "7314e34fe94cf45267f2491e8aee077469e27b9913d7ab79ece6351a5c9f978a"
+    },
+    {
+        "path":  "data/descr_sm_landmarks.txt",
+        "bytes":  5846,
+        "sha256":  "0c3e83bd0e3fd7a81bc8eb34c823f0797d3fc9a0c707587eaf66400ba4a58626"
     },
     {
         "path":  "data/descr_sm_resources.txt",
@@ -356,8 +361,8 @@
     },
     {
         "path":  "data/descr_toggles_ex.txt",
-        "bytes":  9076,
-        "sha256":  "2cf2ba696e4744625447fb72924aae2da35a312701cb83cb2fa539c77a8e7f89"
+        "bytes":  12721,
+        "sha256":  "6ffc582d925ae1412ba09f94b85bd076f5ea54b585c94370b899d2ff7c675230"
     },
     {
         "path":  "data/descr_torch_fire.txt",
@@ -1052,12 +1057,12 @@
     {
         "path":  "data/menu/_m2_options_extended_panels.tga",
         "bytes":  1042892,
-        "sha256":  "4e9f7007649af26e6e08e1d58a6ea83d210e028025cda4e9f0887274973e9fc4"
+        "sha256":  "99d2f6adea7a176b2f30ef656ef88e6245beb789e2d0b6f97d2c7546eb4e233a"
     },
     {
         "path":  "data/menu/mtw2.lnt",
-        "bytes":  700049,
-        "sha256":  "bbecdd22f46b3f8b065c15a6948d4a0ad987a7a8ab6ae5c7cce3fd92b116b7cc"
+        "bytes":  701898,
+        "sha256":  "0a4a56489599e3cdeb4e95ce7dbd790d1991adb00edfc12619f01c27ab0bc09d"
     },
     {
         "path":  "data/menu/mtw2_pieces.txt",
@@ -1430,6 +1435,211 @@
         "sha256":  "d388016e9a20dc8d1b3cb94edf1b6ac256fdc1567605ba3c588731f7b3eb79a0"
     },
     {
+        "path":  "data/terrain/aerial_map/frozen_sea/crevasse_1.cas",
+        "bytes":  6049,
+        "sha256":  "29ba0f4d1b0d553b0bf65d7b5663b865e52f36735c3735bbe6e55e49344d111c"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/crevasse_2.cas",
+        "bytes":  6049,
+        "sha256":  "c4f3a03225fb40c43199834f089836df9ca57c151eb648c15e7065c84e3986bd"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/crevasse_3.cas",
+        "bytes":  6049,
+        "sha256":  "8a6a9a4f3b5f912e8f8da2f007ab9e282ecf59bbd862163187757d88facf5675"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/crevasse_4.cas",
+        "bytes":  6049,
+        "sha256":  "def39db77ebb69015a92694178908ba9b1bfffa94cd6a4eb514af4ea37e7ad1f"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/crevasse_long_x_0.cas",
+        "bytes":  6037,
+        "sha256":  "a8b5ac09078fddd3d6a6f5f164642b0bc2cac1e98b0d86f167713a991e262f20"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/crevasse_long_x_1.cas",
+        "bytes":  6265,
+        "sha256":  "951f8f11da5e19b778e561d1c49dca3d8913d16a26f91de34ec160a528399fd3"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/crevasse_long_z_0.cas",
+        "bytes":  6037,
+        "sha256":  "0336b82a71506b331837928d56036d3e86c248f9851ed8946d02e16381d117e1"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/crevasse_long_z_1.cas",
+        "bytes":  6265,
+        "sha256":  "a9153c0a755dd2022f442a618cbea1e017762c4287417a1e012cf19b257ca6d3"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/glacier_bridge_0.cas",
+        "bytes":  5285,
+        "sha256":  "6d5ac5f78f17ad690316dee860310692c23a67b6f7f2e89cdb508bc3ad287500"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/glacier_bridge_1.cas",
+        "bytes":  5285,
+        "sha256":  "c5d8f80a7bd1c8ca3730ee93bdbdaa7af880c4cd299a071f9a1a4c1d19094f1d"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/glacier_corner_0.cas",
+        "bytes":  4759,
+        "sha256":  "eb548b4dc66f5f65203f62847c879d52505b9151dbfc7ec61b0cf064f5f268d2"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/glacier_corner_1.cas",
+        "bytes":  4759,
+        "sha256":  "b421ec9cb6b323465d615c48e68e7bda9b9de5fdf54219daf51cfcc125e9e1ee"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/glacier_corner_2.cas",
+        "bytes":  4759,
+        "sha256":  "22e0b7359728510e578d3e681f1e8da613ffd662c4b0acc71be0badefd4733f3"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/glacier_corner_3.cas",
+        "bytes":  4759,
+        "sha256":  "f8967f2d5815c4acc078ae886d4c91549a61bfa812b2560302f5e4d5a14d01f8"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/glacier_flat.cas",
+        "bytes":  920,
+        "sha256":  "15c690933b4b7cd95d94675f6c1ae2d3b6f14eff4d751d5d048724272089e73a"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/glacier_outcrop_0.cas",
+        "bytes":  5133,
+        "sha256":  "026e603b43901fc9b8199d3c3f86b10223143dd65a1de6d2184b3ddae91a7789"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/glacier_outcrop_1.cas",
+        "bytes":  5133,
+        "sha256":  "0c293a962f27651bd339566a2975631b1a8c68212b5a96c5e7a122bb432c9b42"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/glacier_outcrop_2.cas",
+        "bytes":  5133,
+        "sha256":  "b914210e908aa531f5761a6ed4a046a41508eef2ee30eb1cc288be9cd1c354c5"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/glacier_outcrop_3.cas",
+        "bytes":  5133,
+        "sha256":  "3edb0de3b978d492f47ab5f5a6449ace016eccc5e5b1b95ef44454bfe7b37f67"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/glacier_pillar_0.cas",
+        "bytes":  5765,
+        "sha256":  "f36bb4e75635841ce987b3670b7569a540c0b5ca33e15f0942889c7014e5f2c7"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/glacier_wall_0.cas",
+        "bytes":  3211,
+        "sha256":  "70dfc0f44cb456c686138906ca492edaa4b28841605a23374e880fa6fc9cf5bf"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/glacier_wall_1.cas",
+        "bytes":  3211,
+        "sha256":  "2e465ab45f5dcee56e182ebb447df498164773b683419ca6d961c76d7fd292d1"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/glacier_wall_2.cas",
+        "bytes":  3211,
+        "sha256":  "952e896a2b76251b8586f38b0df5369cd55a5e248c1d618aed28192fe29bec09"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/glacier_wall_3.cas",
+        "bytes":  3211,
+        "sha256":  "fb7e2598e02db6a45f2ebb57842fc7f9be58a8ace05938b167abc3bbb0ff7c10"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/ice.tga.dds",
+        "bytes":  5592532,
+        "sha256":  "513a2b20ad714a22f2186c4ba27fdb2539d492fdc76810a97426aec76c9e8361"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/ice_block_1.cas",
+        "bytes":  3701,
+        "sha256":  "0c1f8cab06ac30258c5ad31722bf2ab7f5a64d577a3d2b0e7baeb83c9bb3c734"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/ice_block_2.cas",
+        "bytes":  4469,
+        "sha256":  "4705618b4fee5eed45eb7a465ca8e518b2610b33a8475fe5c720151b932fd79f"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/ice_block_3.cas",
+        "bytes":  5593,
+        "sha256":  "aa020460ffeb0648cb694e87d02985c39ce8ba6b71b6997b624ac2752ed2bac4"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/ice_block_4.cas",
+        "bytes":  5823,
+        "sha256":  "0e31cfe0202fd45ec1fca978d03351ac1939dc3fe4c68f12032e3ec92fe1f4b8"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/ice_block_5.cas",
+        "bytes":  4125,
+        "sha256":  "0f508bbc57c23effcd2809ed88afb886a3f2e29b64eb51459fbaed638144c045"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/ice_hill_1x1.cas",
+        "bytes":  4352,
+        "sha256":  "18e56423bccf29beb0ae5f35e7077ecd28c7160a4900e886b350eedb0f71a476"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/ice_hill_1x2_00.cas",
+        "bytes":  4035,
+        "sha256":  "f0072e8282472f1b31cc198aa03a205a91072a8f5b5316c375c5cb93be791027"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/ice_hill_1x2_10.cas",
+        "bytes":  3561,
+        "sha256":  "611ee2c5b7135cbbf7a2512096a5297b4a7b03571359e16064169fd16685fa93"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/ice_hill_2x2_00.cas",
+        "bytes":  2687,
+        "sha256":  "7147ef77ccf014e92a06690bacd9ea92d3be47fe7d2bb73ef762ac49a9261594"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/ice_hill_2x2_01.cas",
+        "bytes":  2725,
+        "sha256":  "6da579223f600a598d50e8122c263ab5ace54aef9b71f56b590d501fb7d5e7d4"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/ice_hill_2x2_10.cas",
+        "bytes":  2499,
+        "sha256":  "fa1b822118461e91f81896641fb6255e570883813c38dbca85f014e714082488"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/ice_hill_2x2_11.cas",
+        "bytes":  2655,
+        "sha256":  "6efb64193e8f93dc8f664ce5db6b1b449043eeac591d1b41367b09770d3b41f3"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/ice2.tga.dds",
+        "bytes":  5592532,
+        "sha256":  "efbf093dd607d418017564356c1fa86569de5d0840519f1496e27a7efb6e8cdb"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/textures/glacier.tga.dds",
+        "bytes":  5592532,
+        "sha256":  "eece0fb0abed458e7ca679e9e6e9403fa024f70c7a2ab58cf598a113082a667c"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/textures/ice_block.tga.dds",
+        "bytes":  5592532,
+        "sha256":  "ebf2e62c60cdec548565d09b508550b54c7a900739bf3545a0ec506c771eeac0"
+    },
+    {
+        "path":  "data/terrain/aerial_map/frozen_sea/textures/ice_lasting.tga.dds",
+        "bytes":  5592532,
+        "sha256":  "fdc88057dfd89e2a2350014da5642ac10d2462e82f0afa404ad9d80ef5d6a28b"
+    },
+    {
         "path":  "data/terrain/aerial_map/ground_types/africa_desert.tga",
         "bytes":  3145772,
         "sha256":  "ea408b19014ab6e30d9f12e332ed0ccd156a81ce064697ae1d63a090ffd56a67"
@@ -1795,6 +2005,16 @@
         "sha256":  "f86e5f66446794045b21f0b3e1f686ac7997724e4fe3f2ce65ad0b46cc150f3c"
     },
     {
+        "path":  "data/terrain/aerial_map/sea/pbr_sky_probe.tga.dds",
+        "bytes":  1398256,
+        "sha256":  "c07f073bbc6aa0194cdfcb4ae759efb22c898710d29bde25cdfe81e5ce278530"
+    },
+    {
+        "path":  "data/terrain/aerial_map/sea/pbr_waves_normal.tga.dds",
+        "bytes":  1398256,
+        "sha256":  "bae124ee070d9894c201cfb68bc7af17d00183827c4c89cb3a655f0c30f76833"
+    },
+    {
         "path":  "data/terrain/water_ex/droplets_sprite.tga.dds",
         "bytes":  349680,
         "sha256":  "fc2c81c008fd559e55a677ff2d1f5d7f0bc1bf9894b03051d6188174879d7e6f"
@@ -1821,8 +2041,8 @@
     },
     {
         "path":  "data/text/czech/battle.txt",
-        "bytes":  19102,
-        "sha256":  "e21a3e1272a888041dc3a3a30c893ee0bd67e1ac91735fabd5fd3fb0d729b0d4"
+        "bytes":  21272,
+        "sha256":  "1b6b2baa9e7f060deb4f18cf5cabb5c46d082a4b860b074c427955fa01f1c821"
     },
     {
         "path":  "data/text/czech/battle_descriptions.txt",
@@ -1891,8 +2111,8 @@
     },
     {
         "path":  "data/text/czech/expanded.txt",
-        "bytes":  69450,
-        "sha256":  "2e1c0d18500ec0636894efbf98e61ee9c04c7427ce658e5484e0b3edbd610438"
+        "bytes":  68185,
+        "sha256":  "9fe5abbc3367fb3abe86e576f8cf0e5b927a29b5a3d8f03e385f1f1c18893544"
     },
     {
         "path":  "data/text/czech/export_advice.txt",
@@ -1946,8 +2166,8 @@
     },
     {
         "path":  "data/text/czech/menu_english.txt",
-        "bytes":  72643,
-        "sha256":  "7771b36ac3ba5219f67daf8c2921ca420581c2f7dee3f39d38352a51afed526f"
+        "bytes":  73656,
+        "sha256":  "5fe71224d5c136d28c2b687c3e9de10d97cc889e43b94ef41bffe6c34c9e9cd4"
     },
     {
         "path":  "data/text/czech/missions.txt",
@@ -1986,13 +2206,13 @@
     },
     {
         "path":  "data/text/czech/shared.txt",
-        "bytes":  18148,
-        "sha256":  "c60672a337da2e8ff3d8bbf3dca60e3e5376f9a43be952ace39ca41ec7d56c49"
+        "bytes":  18202,
+        "sha256":  "781f8084c8c452dcd973d2b128f7ca167389a9710de54e11e5fba9d3d46ae792"
     },
     {
         "path":  "data/text/czech/shortcut.txt",
-        "bytes":  8185,
-        "sha256":  "dc3b823a8757786e40e621a05171854399e19de20b24eb71bb078c4abf3cf4ad"
+        "bytes":  8573,
+        "sha256":  "157a40c6e8a0c7fe943c587d03463edc931a0a1ed488f0d52fdf50d1450cd7b8"
     },
     {
         "path":  "data/text/czech/strat.txt",
@@ -2016,8 +2236,8 @@
     },
     {
         "path":  "data/text/english/battle.txt",
-        "bytes":  17153,
-        "sha256":  "e7afff7b3448f7589a9b31b5482d6bda29783110c2591938d6eac657cfcfa044"
+        "bytes":  19323,
+        "sha256":  "63e677b528bae99e93e5b8c95ecaf5978cb2a07bb9e2e73a6f87cf09dccc46f1"
     },
     {
         "path":  "data/text/english/battle_descriptions.txt",
@@ -2086,8 +2306,8 @@
     },
     {
         "path":  "data/text/english/expanded.txt",
-        "bytes":  61518,
-        "sha256":  "08f7f12518be0802bcb5150ed63b0c370f4ec554fedacb34abba04521db40eaa"
+        "bytes":  60394,
+        "sha256":  "b1c1c43932430a1dc4c7633ff40e12ef4014c39702d3da775d64d6be0360dc84"
     },
     {
         "path":  "data/text/english/export_advice.txt",
@@ -2141,8 +2361,8 @@
     },
     {
         "path":  "data/text/english/menu_english.txt",
-        "bytes":  65686,
-        "sha256":  "b30df6453100b181a8d05257113a79fe337b8439e287bb1d5896b3d2fe653a25"
+        "bytes":  66641,
+        "sha256":  "2da110f3249528da02a5541ba7d11cdbc2157b48a8204ddb6ec9da9cfb08b90e"
     },
     {
         "path":  "data/text/english/missions.txt",
@@ -2181,13 +2401,13 @@
     },
     {
         "path":  "data/text/english/shared.txt",
-        "bytes":  16621,
-        "sha256":  "0f6e6b86df52b51de133ea7c7a589210a55a4d18f365f18170b6806a91d0f953"
+        "bytes":  16674,
+        "sha256":  "dcaa7be0d72e2dd2fe156e5a683482468d8365e153779a864f7deeb6c1b21507"
     },
     {
         "path":  "data/text/english/shortcut.txt",
-        "bytes":  7215,
-        "sha256":  "d73cee13b1cf0c62dff6e31804368fbaa768226a0dc8296e0ac2f5e848fbe137"
+        "bytes":  7603,
+        "sha256":  "cf4b68274013706994bc13d7b762f8775987dde46b8a65ee07be67520e3c7e42"
     },
     {
         "path":  "data/text/english/strat.txt",
@@ -2206,8 +2426,8 @@
     },
     {
         "path":  "data/text/french/battle.txt",
-        "bytes":  20054,
-        "sha256":  "3e6073209abc237e1f6f419ea2d80481c8a215188c99a4ab0e413746bad806cf"
+        "bytes":  22224,
+        "sha256":  "b809891659025b294bb48a518dda5e91f5ee3af1bc11d920f556f599e523a493"
     },
     {
         "path":  "data/text/french/battle_descriptions.txt",
@@ -2276,8 +2496,8 @@
     },
     {
         "path":  "data/text/french/expanded.txt",
-        "bytes":  70620,
-        "sha256":  "9eca598888c69eff56b388dcb49d6f57aacef103d0b2c76785a74c68a0764b6e"
+        "bytes":  69360,
+        "sha256":  "cd613dc63071ce8aedd16b11e69ba35dc0e9086af27ca0cb6277174577d4d2e6"
     },
     {
         "path":  "data/text/french/export_advice.txt",
@@ -2331,8 +2551,8 @@
     },
     {
         "path":  "data/text/french/menu_english.txt",
-        "bytes":  73413,
-        "sha256":  "0e7d0057ef50ba875b10f1ad4157ea48c262b1748138d65c4b2d924068ca4510"
+        "bytes":  74495,
+        "sha256":  "d43b5ddfe88f4e6a41705d278f5a68dbf5efb9ca5f070f854e223022f4de586c"
     },
     {
         "path":  "data/text/french/missions.txt",
@@ -2371,13 +2591,13 @@
     },
     {
         "path":  "data/text/french/shared.txt",
-        "bytes":  18320,
-        "sha256":  "43fa36dc772dc590bc80d4dbb7ac5ab6d22af5f8922de8938b25f170e23fbc19"
+        "bytes":  18382,
+        "sha256":  "41416b3b9a07af8a18a222b00dd08104280c191bdae23e777ac23430bf4fcb56"
     },
     {
         "path":  "data/text/french/shortcut.txt",
-        "bytes":  8515,
-        "sha256":  "0c1397106df06005ed1ef2007336401be6f56157f08488d1022c8ba1c38d5ffa"
+        "bytes":  8903,
+        "sha256":  "9b2a8cbdbe28cb39d095d60fff91005860e02c18c5fd3f9f4e46090699744d02"
     },
     {
         "path":  "data/text/french/strat.txt",
@@ -2396,8 +2616,8 @@
     },
     {
         "path":  "data/text/german/battle.txt",
-        "bytes":  18716,
-        "sha256":  "d77e1a4285c3f58a75cbf885fbc5476673b6448f1b27f2f24b7b475e236335e6"
+        "bytes":  20886,
+        "sha256":  "887f32ae646153455b3ec6e6e00532d96eb7e7a00ce49ddfe72d9cdc514ed639"
     },
     {
         "path":  "data/text/german/battle_descriptions.txt",
@@ -2466,8 +2686,8 @@
     },
     {
         "path":  "data/text/german/expanded.txt",
-        "bytes":  71562,
-        "sha256":  "60d9c0d08d8678b4fba62b426eecaefa5aaca19499dd7021b2515f033e640114"
+        "bytes":  70302,
+        "sha256":  "94151817b6918e0b9f881a4a4f0a8ccf6009e7eda482b4306b16207d9a1de9ba"
     },
     {
         "path":  "data/text/german/export_advice.txt",
@@ -2521,8 +2741,8 @@
     },
     {
         "path":  "data/text/german/menu_english.txt",
-        "bytes":  72274,
-        "sha256":  "a490ba131e4172a326d9ee7196a3122cdcb30402ad53d77d8bed4d9d4ea27317"
+        "bytes":  73348,
+        "sha256":  "049bf9f4f2387b463898af8c6a9f916e8202460062e3ca7cfeed16b7cb4a3af4"
     },
     {
         "path":  "data/text/german/missions.txt",
@@ -2561,13 +2781,13 @@
     },
     {
         "path":  "data/text/german/shared.txt",
-        "bytes":  17896,
-        "sha256":  "d83bfdb99b5fceaa6006f4457456b5264ca0e16cec3a40d03bb4e6fa4df5498f"
+        "bytes":  17954,
+        "sha256":  "2c794518f096e096986575c599a10a610ad1a4080ce41398c22adc6cdd317a35"
     },
     {
         "path":  "data/text/german/shortcut.txt",
-        "bytes":  7915,
-        "sha256":  "d06a0d11c44e6e205b1717aef3d1f8efd4c15efe204740e8cc033fd56912de06"
+        "bytes":  8303,
+        "sha256":  "2da67a43b5eaf88f27e88f7d07d433b15cc07da48cad083fe4ea6bf7643e71f2"
     },
     {
         "path":  "data/text/german/strat.txt",
@@ -2586,8 +2806,8 @@
     },
     {
         "path":  "data/text/hungarian/battle.txt",
-        "bytes":  19205,
-        "sha256":  "73c76e195c89280cef7863f734f629dbed0a9150db78611620a89c27fcef8a08"
+        "bytes":  21375,
+        "sha256":  "9a5e3f57ef308c97977369295a5e1a4824557836e8924236f7cdf041d0de7bb2"
     },
     {
         "path":  "data/text/hungarian/battle_descriptions.txt",
@@ -2656,8 +2876,8 @@
     },
     {
         "path":  "data/text/hungarian/expanded.txt",
-        "bytes":  62011,
-        "sha256":  "8f0d8ff054ff3b7759970c4952c446c8ee47f388ea8320e32040891872d4fda5"
+        "bytes":  60771,
+        "sha256":  "da50c4c943ba9a6bf1490154e3924ebdb49f24f76328f0ef7c036c1ee3b0fd13"
     },
     {
         "path":  "data/text/hungarian/export_advice.txt",
@@ -2711,8 +2931,8 @@
     },
     {
         "path":  "data/text/hungarian/menu_english.txt",
-        "bytes":  75838,
-        "sha256":  "79ad4dc8afb53bf72cafa651c9b3bcdc1662c49d5f84b5b6eb0befc065196e93"
+        "bytes":  76918,
+        "sha256":  "07f35c134ed396e697ac7f396968ca3856c41d99bea0f289589114e229e3657a"
     },
     {
         "path":  "data/text/hungarian/missions.txt",
@@ -2751,13 +2971,13 @@
     },
     {
         "path":  "data/text/hungarian/shared.txt",
-        "bytes":  18695,
-        "sha256":  "be210ba26ff2e91e954d1fd51aaa194283a0e5a73cc19efcbfcaf9b2117c4642"
+        "bytes":  18747,
+        "sha256":  "d7320ca6f51b7f7a43be96dfb3b414ece1f87a5acb28712e0b9c39e10e49f4a0"
     },
     {
         "path":  "data/text/hungarian/shortcut.txt",
-        "bytes":  8618,
-        "sha256":  "a9f4d46f4f22253bb2d52bfcbc636f9193b73a58021b35a41f6ae008257a2b5c"
+        "bytes":  9006,
+        "sha256":  "074dfe18d71832dd61bdde5491c73338e9e43eff99d8195fab2d5eb3e6001db8"
     },
     {
         "path":  "data/text/hungarian/strat.txt",
@@ -2776,8 +2996,8 @@
     },
     {
         "path":  "data/text/italian/battle.txt",
-        "bytes":  18431,
-        "sha256":  "ec956abbc496878a4302161eff84c5e2759903f3651b4c4faf849a1d83a7571b"
+        "bytes":  20601,
+        "sha256":  "9804f0b85d79c224c3ce2fc1287a1b8f68cc6e04c0e21cfb0016f5fb3175bf4f"
     },
     {
         "path":  "data/text/italian/battle_descriptions.txt",
@@ -2846,8 +3066,8 @@
     },
     {
         "path":  "data/text/italian/expanded.txt",
-        "bytes":  66782,
-        "sha256":  "6517851a7d7dc452a825b1e3cba791e7270e1f9fda28c633f91cb685c2df785c"
+        "bytes":  65523,
+        "sha256":  "278554bd7d90e0f07e3862af57b790823ed5463a94b3253e4fcf00e7e20f5d44"
     },
     {
         "path":  "data/text/italian/export_advice.txt",
@@ -2901,8 +3121,8 @@
     },
     {
         "path":  "data/text/italian/menu_english.txt",
-        "bytes":  73226,
-        "sha256":  "9d888782f6c0c0856517605f3663900ced84c7c8d23bfe67955ef24c752c6b23"
+        "bytes":  74306,
+        "sha256":  "960645394820206f28a5ce7282640948e59bbb8ac3828094c106e273947ca12d"
     },
     {
         "path":  "data/text/italian/missions.txt",
@@ -2941,13 +3161,13 @@
     },
     {
         "path":  "data/text/italian/shared.txt",
-        "bytes":  17981,
-        "sha256":  "5bafb8455d680609e88041249b77fcb7019653514a41ed28523a0e3acd59d22e"
+        "bytes":  18045,
+        "sha256":  "d259e6d915363b30110d078772c95fb0bb44a93fd8a660216417ae746117b1e0"
     },
     {
         "path":  "data/text/italian/shortcut.txt",
-        "bytes":  7979,
-        "sha256":  "4a488d301645850644ed18240f45d5e9b845f854dc063097d84cb13891be3635"
+        "bytes":  8367,
+        "sha256":  "a066894aadaf540bd02382c79714ff729811a83d352b9704b5c002ae7be35f03"
     },
     {
         "path":  "data/text/italian/strat.txt",
@@ -2966,8 +3186,8 @@
     },
     {
         "path":  "data/text/polish/battle.txt",
-        "bytes":  18400,
-        "sha256":  "f254ec2fa5649ade668fab4f57af3c38ae09913837ec0cb22b5e968c70a07cd6"
+        "bytes":  20570,
+        "sha256":  "67677e9839f79e1ebd7080214213ac10b9b378b71c8ec85af687ac5cb61a3ce9"
     },
     {
         "path":  "data/text/polish/battle_descriptions.txt",
@@ -3036,8 +3256,8 @@
     },
     {
         "path":  "data/text/polish/expanded.txt",
-        "bytes":  67695,
-        "sha256":  "0846f2264ce7c505704af53f92dfc88d76e2f011274e9d85a5292c331dd282fc"
+        "bytes":  66440,
+        "sha256":  "3afb87e61a80bc4cc4ad2a2eede2c95e9f095577245e61ef6fbb821a592054d0"
     },
     {
         "path":  "data/text/polish/export_advice.txt",
@@ -3091,8 +3311,8 @@
     },
     {
         "path":  "data/text/polish/menu_english.txt",
-        "bytes":  72235,
-        "sha256":  "3d264af7175e04aa27ef23ab4a74ec044833804a2c1e052cca947ffde6bf3aeb"
+        "bytes":  73254,
+        "sha256":  "db2c442a219c192d104f450ec12b4323c747e17dfa35202ca4e17f04979ceb6f"
     },
     {
         "path":  "data/text/polish/missions.txt",
@@ -3131,13 +3351,13 @@
     },
     {
         "path":  "data/text/polish/shared.txt",
-        "bytes":  18294,
-        "sha256":  "56a4e426b86f8c785e74119ac69fd6118afcb28c5fb020fb0dc8c4ee76994eb3"
+        "bytes":  18354,
+        "sha256":  "5bab5e0b9b404c81ad1a31a6ce37f0c10e50e703ed233354a000c8533f5a580d"
     },
     {
         "path":  "data/text/polish/shortcut.txt",
-        "bytes":  8194,
-        "sha256":  "7db7deb1c5309c12936fe04e44c0c9f824d9bca8e0be1fe0774653f05f765b52"
+        "bytes":  8582,
+        "sha256":  "d9b34f4b571b154f96ac104af5304888b2a104aee7a3e0700bb07e1211ffabdc"
     },
     {
         "path":  "data/text/polish/strat.txt",
@@ -3156,8 +3376,8 @@
     },
     {
         "path":  "data/text/russian/battle.txt",
-        "bytes":  24375,
-        "sha256":  "e0587ec459d731346e67fe059abfdfe71a560aae4e93abb9a2c07257794a8e3e"
+        "bytes":  26545,
+        "sha256":  "f943762d9ce27fd924b296f7b6350f65527aa19e0f15c9a6446744ed5e2da8de"
     },
     {
         "path":  "data/text/russian/battle_descriptions.txt",
@@ -3226,8 +3446,8 @@
     },
     {
         "path":  "data/text/russian/expanded.txt",
-        "bytes":  92663,
-        "sha256":  "67228c34161a979f17c0297543301b80249ef8d569331666211be7d7ef0d04d2"
+        "bytes":  91427,
+        "sha256":  "38fb248fd05053fe7ebb35e77b04c87fe8ef01feeaeae72273802b5e00542de0"
     },
     {
         "path":  "data/text/russian/export_advice.txt",
@@ -3281,8 +3501,8 @@
     },
     {
         "path":  "data/text/russian/menu_english.txt",
-        "bytes":  95023,
-        "sha256":  "c8a3364241de0d529ef1eaa53d5ee3f091c83912e8a0d48b4d55a9d3cfe0ae14"
+        "bytes":  96471,
+        "sha256":  "8d55b8962e58b1d25f7986aafc532ce7f5073166e0f6f2dd8b2a1ba5b0174e3c"
     },
     {
         "path":  "data/text/russian/missions.txt",
@@ -3321,13 +3541,13 @@
     },
     {
         "path":  "data/text/russian/shared.txt",
-        "bytes":  23982,
-        "sha256":  "7020cfe06b89e0bf2e7f1cdf755782f3a5d42c560a2a14180b69428faf696bb0"
+        "bytes":  24054,
+        "sha256":  "2f91e30be00fc721ce72e9410dc53b69438f0ed3e1a270392e0643a95ce7d28b"
     },
     {
         "path":  "data/text/russian/shortcut.txt",
-        "bytes":  10835,
-        "sha256":  "12e79a9671a789c1048c634879b51738a928319554d7664254a8e31c49a24a4f"
+        "bytes":  11223,
+        "sha256":  "ca810bccdb7a4742f5b22ddce68ff1df6486ab106e711fa3904d240225e53759"
     },
     {
         "path":  "data/text/russian/strat.txt",
@@ -3346,8 +3566,8 @@
     },
     {
         "path":  "data/text/spanish/battle.txt",
-        "bytes":  19202,
-        "sha256":  "e01f6e830fd291e3ff6a89c59253cbccdfe8c59bf2820b38632b24ad0e591121"
+        "bytes":  21372,
+        "sha256":  "0b92c38ef17a3bd774a4a09447a1b2325cab8a7d9338dcded88dc0eb2de33bea"
     },
     {
         "path":  "data/text/spanish/battle_descriptions.txt",
@@ -3416,8 +3636,8 @@
     },
     {
         "path":  "data/text/spanish/expanded.txt",
-        "bytes":  68204,
-        "sha256":  "dce70d1eb31c890d7b4c20103b66de672bc698a358bc40619b90df234ce73dcc"
+        "bytes":  66948,
+        "sha256":  "6c741817dbf0f904a978da1df8eb5740ffedfdfb3bb8924243e164caad8f50f2"
     },
     {
         "path":  "data/text/spanish/export_advice.txt",
@@ -3471,8 +3691,8 @@
     },
     {
         "path":  "data/text/spanish/menu_english.txt",
-        "bytes":  75044,
-        "sha256":  "f8adf38ced20839888ecd7a8aa65c82bddcb121fc526b70f98e0ea610112479e"
+        "bytes":  76112,
+        "sha256":  "4ce5960ab805f53f994739a30404d5cea90f2cbae918d500e55fd746e30c6e5b"
     },
     {
         "path":  "data/text/spanish/missions.txt",
@@ -3511,13 +3731,13 @@
     },
     {
         "path":  "data/text/spanish/shared.txt",
-        "bytes":  18281,
-        "sha256":  "7fbba1df25e48f4eb9a1eba858cf96cfe136a52acc86745df65b4cbadd20c777"
+        "bytes":  18339,
+        "sha256":  "2e0b50cbdc3f7d582eb5eb0e4091d744bc1b73878409712eeda8b678aab2233d"
     },
     {
         "path":  "data/text/spanish/shortcut.txt",
-        "bytes":  8601,
-        "sha256":  "947270ce71142e890d09b2552fda2a1e9da05462b86bab344535de50ba951142"
+        "bytes":  8989,
+        "sha256":  "8f52cc80170802422345c0a879558025b632d05c3f81c9fc90e4dfaad7f2baac"
     },
     {
         "path":  "data/text/spanish/strat.txt",
@@ -3595,6 +3815,16 @@
         "sha256":  "42272bf7d080694b145cc0c47ce2621ca2f666d47353b43d01502eec4e4e856c"
     },
     {
+        "path":  "data/textures/blood_pool_film.tga.dds",
+        "bytes":  1398228,
+        "sha256":  "d8cd39feed16ce68326e9c3f57202f853dbec1c6f42f0e7bb73697b9b28415a1"
+    },
+    {
+        "path":  "data/textures/blood_pool_normal.tga.dds",
+        "bytes":  1398228,
+        "sha256":  "8401d885fe7afcf7a0f50c6a25669f8a8429e2237c029be1a6a49e78c0ba5fe7"
+    },
+    {
         "path":  "data/ui/autopathpage_01.tga",
         "bytes":  65580,
         "sha256":  "b56c3218a195954e519cfad8a695eb2ffc3e5c75e8d84912a46ff341019c82e6"
@@ -3635,6 +3865,11 @@
         "sha256":  "493c5bc6b0cdaa33824988438d800d42939d0072082c262ab0823fd56e12feb7"
     },
     {
+        "path":  "data/ui/pips/pip_wonder.tga",
+        "bytes":  1068,
+        "sha256":  "87e5c6e0284a522cfcc5a41b613df092114ce5a25601ffefb73bb3d930efe220"
+    },
+    {
         "path":  "data/ui/radar.sd.xml",
         "bytes":  261,
         "sha256":  "e04fb61ba739e2c6b4b109de73ddd108776e33c3556b66c8943d4db2171e2696"
@@ -3673,6 +3908,16 @@
         "path":  "data/ui_hd/battle/L-overflow.png",
         "bytes":  438337,
         "sha256":  "99668742107fe15a36b6821c2686326d0c032e0e77308646981ca2d127a6abeb"
+    },
+    {
+        "path":  "data/ui_hd/battle/M2EX_abilityledge.png",
+        "bytes":  60507,
+        "sha256":  "41792e4557fc8a2be309fd70f6981b36a06b54e254e2730c259e7be54c00b1a7"
+    },
+    {
+        "path":  "data/ui_hd/battle/M2EX_abilityslot.png",
+        "bytes":  9288,
+        "sha256":  "02b8aa73cd3e50cf3aa211865c4a8160ce52e045094b18317e06887e826a6cff"
     },
     {
         "path":  "data/ui_hd/battle/M2EX_charbutton.png",
@@ -3905,6 +4150,11 @@
         "sha256":  "ce0d63f706967e790317c7fcdbadaf0ada28a7f77c94c96a7d0ae3d5df5e1000"
     },
     {
+        "path":  "data/world/maps/base/pbr_water_surface.tga",
+        "bytes":  2663770,
+        "sha256":  "1cdd27cc067aff52eb6751f5a89b23b398ea3c78b19b44e40ba268c049ffee3d"
+    },
+    {
         "path":  "data/world/maps/campaign/imperial_campaign/descr_strat.txt",
         "bytes":  121377,
         "sha256":  "65e484c1b93126d34073f2857585c9f293f02863d5aefaed558aa2eb8f8e2f46"
@@ -3917,32 +4167,32 @@
     {
         "path":  "granny2.dll",
         "bytes":  457872,
-        "sha256":  "3b750d797273a4fddb4403ab1c5ab8608f93a6be2d3d725d1a7c21c978058ba6"
+        "sha256":  "46233fc7cf4718005efbc658511d92f3a72ff96cdd52c903e576ecf5513beacd"
     },
     {
         "path":  "granny2_x64.dll",
         "bytes":  778840,
-        "sha256":  "19a1e03204a784bd6c9ec1cd021c4b420ed3801d55d27914b4749fe73e7e6e0a"
+        "sha256":  "074a68e4d405495ea3fc5650c19ffe952814f542066599aafa3a4256d2e544c9"
     },
     {
         "path":  "libdf.dll",
         "bytes":  245336,
-        "sha256":  "b0e5b06a8827c33a68e259ddd4c3d5b426a6016b4b40e4effa65c35886ed1507"
+        "sha256":  "1a2faefddc1ded54286972bb9c22cb07fa42edd35e479637c8034e92215c64fc"
     },
     {
         "path":  "luabinddll.dll",
         "bytes":  228952,
-        "sha256":  "7ec24891c60c6aa3b5d947531ccc2a68aa256ca0131096c2ea4f872938a3435f"
+        "sha256":  "eabd6f9fa03474e47aeb3c62c0ab41426cf4af66840a78f4ec45efebb18c09c9"
     },
     {
         "path":  "M2EX.exe",
-        "bytes":  49138776,
-        "sha256":  "891b2436bd3b593c4f46fbb1eaa73b4f8d2130a198c550cb31172232dfc615c0"
+        "bytes":  50029144,
+        "sha256":  "21c5c38ae7933d3fd3de9bdfeaaf7af7904ab3724ce12d8d35eac8f245f79da3"
     },
     {
         "path":  "M2EX.xdb",
-        "bytes":  11114594,
-        "sha256":  "d86629639125bd52fcaa43d17301b4182284793041bdaf6a92fb2b44c832166e"
+        "bytes":  11417226,
+        "sha256":  "dbcefd420f8d51bf72ab4ed0540542d1d7d848a7a53324b01892b72452fb7b74"
     },
     {
         "path":  "miles/binkawin64.asi",
@@ -3972,7 +4222,7 @@
     {
         "path":  "miles/mss64midi.dll",
         "bytes":  257624,
-        "sha256":  "9c0165d8802cfaf3ca0ac1d1163004bdb2bf5f1002c86f839ade8eca86ba0444"
+        "sha256":  "46fcc0f35131acaab269dd85c6c20c6fe1bd23f6d180e9f66446b1c40b754e25"
     },
     {
         "path":  "miles/mss64mp3.asi",
@@ -3992,37 +4242,37 @@
     {
         "path":  "mss64.dll",
         "bytes":  583256,
-        "sha256":  "ad6a0a638c40e12a64bbda2b7e78bc7137fda3d25216f252fcd9de595394bb1b"
+        "sha256":  "f3b2b3265fcfbd3c20e7f052c6d7cf5e4d4a063d9d93a6b14ecc99d482d545ec"
     },
     {
         "path":  "mss64midi.dll",
         "bytes":  257624,
-        "sha256":  "ca4a927a5f9873020e5c49081173eb3825a8deb290829c3c8d35082d243d3a50"
+        "sha256":  "4f766debfbd37c32f4778bfbee7807c67895d706bf3d27f6d4dcd7c0e9e60899"
     },
     {
         "path":  "msvcp140.dll",
         "bytes":  653776,
-        "sha256":  "6c016e7021736b7c53f07e295976f3a72caa48674287e15f826caabe5dbfe863"
+        "sha256":  "5874ca9582f0e9c070bdf1a7b708120e4c8f1b6724d29add1b28485e521c5451"
     },
     {
         "path":  "msvcp140_1.dll",
         "bytes":  43472,
-        "sha256":  "805d02ba96db12ccacf6cd81bcd378c6d805cf4d58c9057b8c73f4e026198d63"
+        "sha256":  "20c7dcc24a558305d4016ca3980c2a73ce58b8fe855f977729665af8aa2ddebd"
     },
     {
         "path":  "msvcp140_2.dll",
         "bytes":  279064,
-        "sha256":  "5e766285f4149c5ad0977a58a244b3505205b49b4490177286b948cf5c28585a"
+        "sha256":  "bd736b4f310c766642d0a8e912a10ae00c95e610cf42c0f17692dbf05b7830ec"
     },
     {
         "path":  "msvcp140_atomic_wait.dll",
         "bytes":  65560,
-        "sha256":  "0b256ab448f1497886381be44aeef40fd92a3b9482557f0bba41d891671e8cd5"
+        "sha256":  "c26b6d33eca8bd132617112db93a9ff85728e467df0790bf4f74728383b5875e"
     },
     {
         "path":  "msvcp140_codecvt_ids.dll",
         "bytes":  39456,
-        "sha256":  "60b66edfeb634d2184a4f684dd616bc035893a679deb716bac5e29da4a3e3615"
+        "sha256":  "d0923df471daf8903c3bca998271d43fc6713a078294e11646a3ca1d7cd2a837"
     },
     {
         "path":  "packs/voices.pack",
@@ -4031,8 +4281,8 @@
     },
     {
         "path":  "script/main.nut",
-        "bytes":  929,
-        "sha256":  "550ca045ec1c677ba90a915da4b8c93d1d90418affe4005692d18523d545324c"
+        "bytes":  957,
+        "sha256":  "721924c62877575519519f3d0be038f4bc91f5ad848dfab4481a805d862b24ec"
     },
     {
         "path":  "script/manifest.nut",
@@ -4041,38 +4291,48 @@
     },
     {
         "path":  "script/ui/art.nut",
-        "bytes":  4409,
-        "sha256":  "e009fd59e87d6f2981b32a7f5972c02c9200e5be0e7a552ef5fa24ceed496616"
+        "bytes":  5565,
+        "sha256":  "61f4826e2e2c1bedaed7e7a06afe4e73a993b61d209eeebb717c88ae449b4b6b"
     },
     {
         "path":  "script/ui/battle_hud.nut",
-        "bytes":  7858,
-        "sha256":  "8dd2c98fc3789348d255f1d6c99c74c6c2235651ce4795b3b50bc789303fb448"
+        "bytes":  21399,
+        "sha256":  "8f6cf09ca0b1a2d8b5b3d3c50a26b1d5b85040e7dd739de9584b61da8f985a54"
     },
     {
         "path":  "script/ui/campaign_hud.nut",
-        "bytes":  9225,
-        "sha256":  "aafc7aa5e82e40d4f97c6fae176479d3cb48fb2699d5e07b6c292854523bf4be"
+        "bytes":  10497,
+        "sha256":  "cc0275c8d006e74d76e5c812ee03f6baffaf15235d22548131a866d33e276e30"
+    },
+    {
+        "path":  "script/ui/forms.nut",
+        "bytes":  8806,
+        "sha256":  "9e66c17917f3db8ca25940485a2a4d63a2ac145179abf08072612c2dbac148d0"
     },
     {
         "path":  "script/ui/lib.nut",
-        "bytes":  2167,
-        "sha256":  "fa507ab3ada2dbf5a7d7d7a7603493b2905b422c9b510b3e52172e7035c735f0"
+        "bytes":  2587,
+        "sha256":  "5cc9b4e850d02e67d071c78244a6b8c6e3f6fb7b07546c16c7259d1d2df019de"
     },
     {
         "path":  "script/ui/main.nut",
-        "bytes":  1251,
-        "sha256":  "c0018a2eee6c61a5d1159b05a96f4e9df85ec0df8841bf36a77f496abb8133ba"
+        "bytes":  1651,
+        "sha256":  "8e02cb5ae2d8cb69e99cd41165deec57ea602a3e6bb044b1cd47858d12c161b2"
     },
     {
         "path":  "script/ui/rack.nut",
-        "bytes":  12398,
-        "sha256":  "ae15bb9efae43355d6b483d863afd3599d5984dd93610829fcac05c54952ff1c"
+        "bytes":  28873,
+        "sha256":  "34879390117b7bf6a0ca912735b7620f827e1456a81bc2f3fb0cac23145bba38"
+    },
+    {
+        "path":  "script/ui/tools.nut",
+        "bytes":  2161,
+        "sha256":  "af5bac78247b062cec23a620c427c7f09ed4cebb1e7f0203efffbceb2579bd37"
     },
     {
         "path":  "steam_api64.dll",
         "bytes":  324880,
-        "sha256":  "4099fd5ef4bd42045f08f1b1ba51d3e6a2a4f15a47bd2dc1a12e7227755813f0"
+        "sha256":  "a8dc8a50fae29d8471227e7e58e661e476e3b86cd0ce482b5ed4dfe944324714"
     },
     {
         "path":  "steam_appid.txt",
@@ -4081,27 +4341,27 @@
     },
     {
         "path":  "SteamAndSteel.xdb",
-        "bytes":  11114594,
-        "sha256":  "d86629639125bd52fcaa43d17301b4182284793041bdaf6a92fb2b44c832166e"
+        "bytes":  11417226,
+        "sha256":  "dbcefd420f8d51bf72ab4ed0540542d1d7d848a7a53324b01892b72452fb7b74"
     },
     {
         "path":  "vccorlib140.dll",
         "bytes":  356296,
-        "sha256":  "2874309a649904a53788f6c3b00e215d8f035bc6607fb3669f1cf6ede6cb1b03"
+        "sha256":  "993ca0f916dee68bb38053b6d81315a927c8d6fb9d94499a4796e42b09dbff63"
     },
     {
         "path":  "vcruntime140.dll",
         "bytes":  187424,
-        "sha256":  "7a66f900f0b8c86b71dfcd3fafc04c17a75fb9ac38602040e39b39305c0ebabc"
+        "sha256":  "30005334a1a55b8ea9787feaee484d9ff4bb29006ec2ce48367744f36d7910e0"
     },
     {
         "path":  "vcruntime140_1.dll",
         "bytes":  57880,
-        "sha256":  "e4ce8a6ab77862ab385e07285572f07902a031cb92de8fd6dfbe92e6a9882ce4"
+        "sha256":  "abd0f4270fee075df9eabc1335ae7b86c7c2eb06374429b950e9268636c3b153"
     },
     {
         "path":  "vcruntime140_threads.dll",
         "bytes":  46536,
-        "sha256":  "5a242e5c3f4262a3d5082efb914353f65d75108993bdf486b6010f20a4e85f63"
+        "sha256":  "91565e1db8df302485a6494f5d2ebb4371c067300b7ec54aba6122f5599e33de"
     }
 ]

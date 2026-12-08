@@ -6,6 +6,16 @@ If that stable build predates M2EX dismounting, also pass `-StripUnsupportedDism
 
 This directory defines the public release independently of the development tree. The builder creates a new staging directory outside the repository and never deletes development files.
 
+## Pinned M2EX runtime
+
+`m2ex-runtime-manifest.json` describes M2EX stable release **04/12** (published 2026-12-04, executable `development x64 7c1e582c8`), staged with `Sync-M2EXRuntime.ps1 -ArchiveOnly`. The archive is `M2EX.7z` from https://github.com/Pannoniae/rex/releases/tag/04%2F12, SHA-256 `ddcbdf4d5b53c0064c73be19044125e8311fbf81e9c995710c6dceb971b88d0c`. This build supports the `can_dismount` attribute and `dismount_skeleton` lines, so do not pass `-StripUnsupportedDismount` with it. Build the release with:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File tools/release/Build-SteamSteelRelease.ps1 -Version 1.2 -AuditDuplicates -CreateArchive -M2EXArchive ..\steamsteel-release-builds\m2ex-04-12\M2EX.7z
+```
+
+Saves made with 04/12 do not load in older M2EX builds, and every campaign rebuilds `map.rwm` once on first load.
+
 ## Build a prerelease staging directory
 
 ```powershell
