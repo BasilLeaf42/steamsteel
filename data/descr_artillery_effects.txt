@@ -83,7 +83,7 @@ effect cannon_shot_test_smoke
 	{
 		; main explosion
 		model 					models_effects/cannon_muzzle_flash_smoke.CAS
-		anim_time				160
+		anim_time				40
 		max_scale   			30
 		max_particle_scale 		.5
 		scale_time_bias			0.9
@@ -193,7 +193,7 @@ effect cannon_shot_basilisk_smoke
 	{
 		; main explosion
 		model 					models_effects/cannon_muzzle_flash_smoke.CAS
-		anim_time				160
+		anim_time				40
 		max_scale   			20
 		max_particle_scale 		3
 		scale_time_bias			0.9
@@ -304,7 +304,7 @@ effect cannon_shot_bombard_smoke
 	{
 		; main explosion
 		model 					models_effects/cannon_muzzle_flash_smoke.CAS
-		anim_time				110
+		anim_time				40
 		max_scale   			11
 		max_particle_scale 		3.4
 		scale_time_bias			0.9
@@ -636,7 +636,7 @@ effect cannon_shot_Culverin_smoke
 	{
 		; main explosion
 		model 					models_effects/cannon_muzzle_flash_smoke.CAS
-		anim_time				160
+		anim_time				40
 		max_scale   			12
 		max_particle_scale 		.5
 		scale_time_bias			0.9
@@ -1090,7 +1090,7 @@ effect cannon_shot_Huge_Bombard_smoke
 	{
 		; main explosion
 		model 					models_effects/cannon_muzzle_flash_smoke_dark.CAS
-		anim_time				150
+		anim_time				40
 		max_scale   			20
 		max_particle_scale 		1
 		scale_time_bias			0.9
@@ -1492,7 +1492,7 @@ effect musket_shot_smoke
 	{
 		; main explosion
 		model 					models_effects/cannon_muzzle_flash_smoke.CAS
-		anim_time				15
+		anim_time				8
 		max_scale   			8
 		max_particle_scale 		2
 		scale_time_bias			0.9
@@ -1518,7 +1518,7 @@ effect musket_shot_smoke_linger_small
 		; clr_adjust_by_ambient_intensity 
 
 		model 					models_effects/muzzle_flash_dust.CAS
-		anim_time				60
+		anim_time				40
 		max_scale   			12
 		max_particle_scale 		0.8
 		scale_time_bias			0.3
