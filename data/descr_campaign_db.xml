@@ -80,7 +80,7 @@
       <parent_to_child_min_age_diff uint = "12"/>
       <min_adoption_age uint = "16"/>
       <max_adoption_age uint = "40"/>
-      <max_age_for_conception uint = "40"/>
+      <max_age_for_conception uint = "50"/>
       <age_of_manhood_close uint = "14"/>
       <max_number_of_children uint = "4"/>
    </family_tree>

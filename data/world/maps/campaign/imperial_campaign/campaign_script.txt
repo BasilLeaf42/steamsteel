@@ -46,6 +46,250 @@ script
     ;;;;;;;;;;;;;		       Economy      			;;;;;;;;;;;;;;;;;;;;;;;
     ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 
+    ; AI debt relief (release-fixes 2026-12-08): late-game AI factions were
+    ; collapsing into debt. Any AI faction that starts a turn in the red gets
+    ; 3000 so it can keep paying for buildings and garrisons.
+
+    monitor_event FactionTurnStart FactionType portugala
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money portugala, 3000
+
+    end_monitor
+
+    monitor_event FactionTurnStart FactionType milan
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money milan, 3000
+
+    end_monitor
+
+    monitor_event FactionTurnStart FactionType scotland
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money scotland, 3000
+
+    end_monitor
+
+    monitor_event FactionTurnStart FactionType denmark
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money denmark, 3000
+
+    end_monitor
+
+    monitor_event FactionTurnStart FactionType poland
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money poland, 3000
+
+    end_monitor
+
+    monitor_event FactionTurnStart FactionType aztecs
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money aztecs, 3000
+
+    end_monitor
+
+    monitor_event FactionTurnStart FactionType england
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money england, 3000
+
+    end_monitor
+
+    monitor_event FactionTurnStart FactionType france
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money france, 3000
+
+    end_monitor
+
+    monitor_event FactionTurnStart FactionType hre
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money hre, 3000
+
+    end_monitor
+
+    monitor_event FactionTurnStart FactionType spain
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money spain, 3000
+
+    end_monitor
+
+    monitor_event FactionTurnStart FactionType portugal
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money portugal, 3000
+
+    end_monitor
+
+    monitor_event FactionTurnStart FactionType sicily
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money sicily, 3000
+
+    end_monitor
+
+    monitor_event FactionTurnStart FactionType normans
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money normans, 3000
+
+    end_monitor
+
+    monitor_event FactionTurnStart FactionType mongols
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money mongols, 3000
+
+    end_monitor
+
+    monitor_event FactionTurnStart FactionType venice
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money venice, 3000
+
+    end_monitor
+
+    monitor_event FactionTurnStart FactionType russia
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money russia, 3000
+
+    end_monitor
+
+    monitor_event FactionTurnStart FactionType hungary
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money hungary, 3000
+
+    end_monitor
+
+    monitor_event FactionTurnStart FactionType moors
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money moors, 3000
+
+    end_monitor
+
+    monitor_event FactionTurnStart FactionType teu
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money teu, 3000
+
+    end_monitor
+
+    monitor_event FactionTurnStart FactionType lith
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money lith, 3000
+
+    end_monitor
+
+    monitor_event FactionTurnStart FactionType turks
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money turks, 3000
+
+    end_monitor
+
+    monitor_event FactionTurnStart FactionType golden
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money golden, 3000
+
+    end_monitor
+
+    monitor_event FactionTurnStart FactionType egypt
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money egypt, 3000
+
+    end_monitor
+
+    monitor_event FactionTurnStart FactionType timurids
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money timurids, 3000
+
+    end_monitor
+
+    monitor_event FactionTurnStart FactionType cuman
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money cuman, 3000
+
+    end_monitor
+
+    monitor_event FactionTurnStart FactionType bulga
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money bulga, 3000
+
+    end_monitor
+
+    monitor_event FactionTurnStart FactionType cru
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money cru, 3000
+
+    end_monitor
+
+    monitor_event FactionTurnStart FactionType byzantium
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money byzantium, 3000
+
+    end_monitor
+
+    monitor_event FactionTurnStart FactionType papal_states
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money papal_states, 3000
+
+    end_monitor
+
+    monitor_event FactionTurnStart FactionType saxons
+        and not FactionIsLocal
+        and Treasury < 0
+
+        console_command add_money saxons, 3000
+
+    end_monitor
+
 
     monitor_event FactionTurnStart FactionType portugala
         and not FactionIsLocal
