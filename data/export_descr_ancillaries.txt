@@ -28,7 +28,7 @@ Ancillary actor
 Ancillary adultress
     Type Sex
     Transferable  0 
-    Image adultress.tga
+    Image Adulteress.tga
     Description adultress_desc
     EffectsDescription adultress_effects_desc
     Effect Chivalry -1 
@@ -40,7 +40,7 @@ Ancillary adultress
 Ancillary adultress_foreign
     Type Sex
     Transferable  0 
-    Image adultress_foreign.tga
+    Image Foreign_Adulteress.tga
     Description adultress_foreign_desc
     EffectsDescription adultress_foreign_effects_desc
     Effect Chivalry -1 
@@ -74,7 +74,7 @@ Ancillary architect
 Ancillary armour_custom
     Type Item
     Transferable  0 
-    Image armour_custom.tga
+    Image Custom_Armour.tga
     ExcludedAncillaries armour_ornate
     Description armour_custom_desc
     EffectsDescription armour_custom_effects_desc
@@ -84,7 +84,7 @@ Ancillary armour_custom
 Ancillary armour_ornate
     Type Item
     Transferable  0 
-    Image armour_ornate.tga
+    Image Ornate_Armour.tga
     ExcludedAncillaries armour_custom
     Description armour_ornate_desc
     EffectsDescription armour_ornate_effects_desc
@@ -309,7 +309,7 @@ Ancillary false_documents
 Ancillary fool_brilliant
     Type Court
     Transferable  0 
-    Image fool_brilliant.tga
+    Image Brilliant_Fool.tga
     ExcludedAncillaries master_of_assassins
     Description fool_brilliant_desc
     EffectsDescription fool_brilliant_effects_desc
@@ -429,7 +429,7 @@ Ancillary obsessed_suitor
 Ancillary ordinance_master
     Type Military
     Transferable  0 
-    Image ordinance_master.tga
+    Image Ordnance_Master.tga
     Description ordinance_master_desc
     EffectsDescription ordinance_master_effects_desc
     Effect GunpowderCommand  1 
@@ -450,7 +450,7 @@ Ancillary overseer
 Ancillary pet_bloodhound
     Type Pet
     Transferable  0 
-    Image pet_bloodhound.tga
+    Image Bloodhound.tga
     Description pet_bloodhound_desc
     EffectsDescription pet_bloodhound_effects_desc
     Effect Subterfuge  2 
@@ -461,7 +461,7 @@ Ancillary pet_bloodhound
 Ancillary pet_guarddog
     Type Pet
     Transferable  0 
-    Image pet_guarddog.tga
+    Image Guard_Dog.tga
     Description pet_guarddog_desc
     EffectsDescription pet_guarddog_effects_desc
     Effect PersonalSecurity  2 
