@@ -5,126 +5,122 @@
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 
 music_type ss_csa
+	regions Apache_Province Granada_Province Corinth_Province Kansas_Province Utah_Province Nuevo_Mexico_Province Augustine_Province Choctaw_Province Comanche_Province
 
 
 factions milan
 
 music_type ss_qing
-
+	regions Xining_Province Beijing_Province Xian_Province Nanjing_Province Kunming_Province Chengdu_Province Guiyang_Province Fuzhou_Province Guangzhou_Province Shen_Province Tibet_Province Karakorum_Province Ulan_Bator_Province Qarshi_Province Korea_Province Yinchuan_Province
 
 factions byzantium
 
 music_type ss_zulu
-
+	regions Vijanagar_Province Kanem_Province Afrique_Centrale_Province Zhengzhou_Province Corne_Afrique_Province Ceyland_Province Mombasa_Province Madagascar_Province Mozambique_Province Namibie_Province Hankou_Province Rhodesie_Province Mali_Province Cote_Guinee_Province Volgograd_Province Kongo_Province
 
 factions lith
 
 music_type ss_arabic
-
+	regions Caire_Province Sudan_Province Tripolitaine_Province Fez_Province Marrakesh_Province Krasnodar_Province Antioch_Province Damascus_Province Mecca_Province Arabie_Province Yemen_Province Qatar_Province Baghdad_Province
 
 factions moors golden papal_states
 
 music_type steppe
-
+	regions Kyptchak_Province Korasan_Province Khwarzam_Province Tashkent_Province Bukhara_Province Arqin_Province Astana_Province Almaty_Province Aksu_Province Turfan_Province
 
 factions cuman
 
 music_type ss_boer
-
+	regions Rhodesie_Province Jerusalemb_Province Afrique_Sud_Province
 
 factions teu
 
 music_type ss_india
-
+	regions Sind_Province Dehli_Province Rajputana_Province Gondowan_Province Bengal_Province Mysore_Province Orissa_Province
 
 factions bulga
 
 music_type ss_russia
-
+	regions Novgorod_Province Moscou_Province Arkhangelsk_Province Ufa_Province Tyumen_Province Caffa_Province Siberia_Province Irkutsk_Province Ulan_Ude_Province Khabarovsk_Province Kiev_Province Smolensk_Province
 
 factions russia
 
 music_type ss_afghan
-
+	regions Herat_Province Kandahar_Province Baluchistan_Province
 
 factions timurids
 
 music_type ss_brazil
-
+	regions Salvador_Province Rio_Janeiro_Province Potosi_Province Sao_Paulo_Province
 
 factions poland
 
 music_type ss_denmark
-
+	regions Arhus_Province Vestlandet_Province Tromso_Province Stockholm_Province NFinlande_Province Laponie_Province
 
 factions sicily normans
 
-music_type ss_dutch
-
-
-factions portugal
-
 music_type ss_italy
-
+	regions Milan_Province Venice_Province Roman_Province Cagliari_Province Naples_Province Nuuk_Province
 
 factions venice
 
 music_type ss_meiji
-
+	regions Estonie_Province Akita_Province Sendai_Province Hokkaido_Province Edo_Province Kyoto_Province
 
 factions saxons
 
 music_type ss_otto
-
+	regions Constantinople_Province Anatolie_Province Trebizond_Province
 
 factions turks
 
 music_type ss_prussia
+	regions Hollande_Province Hamburg_Province Bern_Province Hohenstauffen_Province Baviere_Province Magdeburg_Province Tejo_Province
 
-
-factions hre
+factions hre portugal
 
 music_type ss_qajar
-
+	regions Yerevan_Province Baku_Province Sarkel_Province Tabriz_Province Ajan_Province Fais_Province Kerman_Province
 
 factions egypt
 
 music_type ss_samerica
-
+	regions Santa_Marta_Province Cholula_Province Peru_Province South_Peru_Province Bolivia_Province Paraguay_Province Cuzco_Province Moravie_Province Sao_Paulo_Province Rio_Plata_Province Rio_Negro_Province Philipines_Province Mexico_Province Galicie_Province Veracruz_Province Bolgar_Province Panama_Province Havana_Province Jamaica_Province Domrep_Province
 
 factions scotland aztecs denmark
 
 music_type ss_spain
-
+	regions Zaragoza_Province Leon_Province Toledo_Province Cordoba_Province Lisbon_Province
 
 factions spain
 
 music_type ss_union
-
+	regions Dakota_Province Zhengding_Province Abenaki_Province Algarve_Province Tualatin_Province Tongva_Province Alaska_Province Arctic_Province Ruperts_land_Province Quebec_Province Lodz_Province
 
 factions portugala
 
 music_type ss_france
-
+	regions Paris_Province Dijon_Province Bordeaux_Province Marseille_Province
 
 factions france
 
 music_type ss_gb
-
+	regions Edinburgh_Province Angleterre_Province York_Province Islande_Province W_aust_Province Lan_na_Province Gujerat_Province New_zealand_Province
 
 factions england
 
 music_type ss_greece
-
+	regions Thessalonica_Province Hellenie_Province Smyrna_Province
 
 factions mongols
 
 music_type ss_hungary
-
+	regions Prague_Province Innsbruck_Province Cracow_Province Pomeranie_Province Riga_Province Buda_Province Brann_Province Mesie_Province Sofia_Province
 
 factions hungary
 
 music_type southeastern
-
+	regions Ayudhya_Province Taungoo_Province Vietnam_Province Decan_Province Lang_sang_Province Cambodia_Province Malaysia_Province Brunei_Province Java_Province Bihar_Province Iaroslavl_Province Papua_Province
 
 factions cru
